@@ -1,0 +1,1525 @@
+{
+  "site": "https://getea.co/sp/",
+  "date": "2026-12-24T01:01:53.152Z",
+  "pages": [
+    {
+      "url": "https://getea.co/sp/",
+      "path": "sp/index.html"
+    }
+  ],
+  "snapshots": [],
+  "routes": [],
+  "files": [
+    {
+      "url": "https://getea.co/sp/4e8257ccaf05c4d6-phone.css",
+      "path": "sp/4e8257ccaf05c4d6-phone.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 32917
+    },
+    {
+      "url": "https://getea.co/sp/7a0323302b26c54d-touch.css",
+      "path": "sp/7a0323302b26c54d-touch.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 8673
+    },
+    {
+      "url": "https://getea.co/sp/125cec62bae79f45-hud.css",
+      "path": "sp/125cec62bae79f45-hud.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 36382
+    },
+    {
+      "url": "https://getea.co/sp/697559cde2ac39de-rail.css",
+      "path": "sp/697559cde2ac39de-rail.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 6773
+    },
+    {
+      "url": "https://getea.co/sp/f65018d56cc25112-dressing.css",
+      "path": "sp/f65018d56cc25112-dressing.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 9801
+    },
+    {
+      "url": "https://getea.co/sp/5ad46aeb045e6d9a-sampa.css",
+      "path": "sp/5ad46aeb045e6d9a-sampa.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 8818
+    },
+    {
+      "url": "https://getea.co/sp/67d0bb8794e69d48-thanks.css",
+      "path": "sp/67d0bb8794e69d48-thanks.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 1840
+    },
+    {
+      "url": "https://getea.co/modes.css?v=f4425fb33f60",
+      "path": "modes__1auug1y.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 4834
+    },
+    {
+      "url": "https://getea.co/age.css?v=07921efacb8a",
+      "path": "age__2d0rlw.css",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/css; charset=utf-8",
+      "size": 1680
+    },
+    {
+      "url": "https://getea.co/sp/sampa-titulo.svg?v=763818d1ee5e",
+      "path": "sp/sampa-titulo__1tlnlm9.svg",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/svg+xml",
+      "size": 3728
+    },
+    {
+      "url": "https://getea.co/age.js?v=deb74353d7dc",
+      "path": "age__9qbhje.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 2600
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "path": "_ext/static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript;charset=UTF-8",
+      "size": 31853
+    },
+    {
+      "url": "https://getea.co/frevo.woff",
+      "path": "frevo.woff",
+      "method": "GET",
+      "via": "direct",
+      "type": "font/woff",
+      "size": 2724
+    },
+    {
+      "url": "https://getea.co/sp/f699e49c024520fe-favicon.svg",
+      "path": "sp/f699e49c024520fe-favicon.svg",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/svg+xml",
+      "size": 467
+    },
+    {
+      "url": "https://getea.co/sp/2a86ea4d18b5d8a9-frevo.woff",
+      "path": "sp/2a86ea4d18b5d8a9-frevo.woff",
+      "method": "GET",
+      "via": "direct",
+      "type": "font/woff",
+      "size": 2724
+    },
+    {
+      "url": "https://getea.co/sp/sampa-paulista.webp?v=366a88afc546",
+      "path": "sp/sampa-paulista__lzcpgw.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 305476
+    },
+    {
+      "url": "https://getea.co/sp/sampa-vertical.webp?v=19f82c991978",
+      "path": "sp/sampa-vertical__173t7lr.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 297920
+    },
+    {
+      "url": "https://getea.co/sp/sampa-vestiario.webp?v=5a099a0be332",
+      "path": "sp/sampa-vestiario__16nvwzj.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 581420
+    },
+    {
+      "url": "https://getea.co/robots.txt",
+      "path": "robots.txt",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/plain; charset=utf-8",
+      "size": 1248
+    },
+    {
+      "url": "https://getea.co/sp/sampa-share.jpg?v=abd14846fb36",
+      "path": "sp/sampa-share__1kmfdti.jpg",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/jpeg",
+      "size": 287832
+    },
+    {
+      "url": "https://getea.co/sp/747ca3a8e0fdda41-rua-violao.mp3",
+      "path": "sp/747ca3a8e0fdda41-rua-violao.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 126404
+    },
+    {
+      "url": "https://getea.co/sp/dcfb5cd05a8e5973-lata.mp3",
+      "path": "sp/dcfb5cd05a8e5973-lata.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 444096
+    },
+    {
+      "url": "https://getea.co/sp/5808057526fcba7c-consolacao.mp3",
+      "path": "sp/5808057526fcba7c-consolacao.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 405216
+    },
+    {
+      "url": "https://getea.co/sp/e666708ead4c2b91-roda.mp3",
+      "path": "sp/e666708ead4c2b91-roda.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 481248
+    },
+    {
+      "url": "https://getea.co/sp/aa7a61b663120e55-boi.mp3",
+      "path": "sp/aa7a61b663120e55-boi.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 384912
+    },
+    {
+      "url": "https://getea.co/sp/e49804018f8562c6-rua-sons.mp3",
+      "path": "sp/e49804018f8562c6-rua-sons.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 120960
+    },
+    {
+      "url": "https://getea.co/sp/e1314487ada1b01d-aproximacao.mp3",
+      "path": "sp/e1314487ada1b01d-aproximacao.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 42768
+    },
+    {
+      "url": "https://getea.co/sp/94607a8a4252d284-rua-sax.mp3",
+      "path": "sp/94607a8a4252d284-rua-sax.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 126404
+    },
+    {
+      "url": "https://getea.co/sp/b3ea32f892e39253-motores.mp3",
+      "path": "sp/b3ea32f892e39253-motores.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 441647
+    },
+    {
+      "url": "https://getea.co/sp/994ee824add96f36-automotivo.mp3",
+      "path": "sp/994ee824add96f36-automotivo.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 233612
+    },
+    {
+      "url": "https://getea.co/sp/c79b831d9f808c92-banca-marcas.svg",
+      "path": "sp/c79b831d9f808c92-banca-marcas.svg",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/svg+xml",
+      "size": 2952
+    },
+    {
+      "url": "https://getea.co/sp/70853d3c8a6f0c2f-banca-editorial.webp",
+      "path": "sp/70853d3c8a6f0c2f-banca-editorial.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 180984
+    },
+    {
+      "url": "https://getea.co/sp/4186542c21e951de-belas-artes.webp",
+      "path": "sp/4186542c21e951de-belas-artes.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 198476
+    },
+    {
+      "url": "https://getea.co/sp/618122e21debf09c-cartazes.webp",
+      "path": "sp/618122e21debf09c-cartazes.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 237272
+    },
+    {
+      "url": "https://getea.co/sp/fd57b72fce16c8b0-metro-anuncios.webp",
+      "path": "sp/fd57b72fce16c8b0-metro-anuncios.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 290160
+    },
+    {
+      "url": "https://getea.co/sp/850b740cb4110ef9-campanhas.webp",
+      "path": "sp/850b740cb4110ef9-campanhas.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 173768
+    },
+    {
+      "url": "https://getea.co/sp/2eae76b2a90bac7b-murais-1.webp",
+      "path": "sp/2eae76b2a90bac7b-murais-1.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 386282
+    },
+    {
+      "url": "https://getea.co/sp/872319ff7cdcfb5d-murais-2.webp",
+      "path": "sp/872319ff7cdcfb5d-murais-2.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 365524
+    },
+    {
+      "url": "https://getea.co/sp/b9c0cfb3c7410658-murais-3.webp",
+      "path": "sp/b9c0cfb3c7410658-murais-3.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 520934
+    },
+    {
+      "url": "https://getea.co/sp/d44d2d0a019176bc-murais-4.webp",
+      "path": "sp/d44d2d0a019176bc-murais-4.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 418926
+    },
+    {
+      "url": "https://getea.co/sp/678781e5b4b818bc-anuncios.webp",
+      "path": "sp/678781e5b4b818bc-anuncios.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 243798
+    },
+    {
+      "url": "https://getea.co/sp/575942779c1ec1f7-rodas.webp",
+      "path": "sp/575942779c1ec1f7-rodas.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 18498
+    },
+    {
+      "url": "https://getea.co/sp/2a149bd21e6e9ec3-feira.webp",
+      "path": "sp/2a149bd21e6e9ec3-feira.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 170266
+    },
+    {
+      "url": "https://getea.co/sp/3a31ef3993c7df12-aderecos.webp",
+      "path": "sp/3a31ef3993c7df12-aderecos.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 139886
+    },
+    {
+      "url": "https://getea.co/sp/1fdcef8efdb97a37-fotogramas.webp",
+      "path": "sp/1fdcef8efdb97a37-fotogramas.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 168192
+    },
+    {
+      "url": "https://getea.co/sp/421905acc1af190c-balcao.webp",
+      "path": "sp/421905acc1af190c-balcao.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 176250
+    },
+    {
+      "url": "https://getea.co/sp/245fa7d85e66a52f-comuna.webp",
+      "path": "sp/245fa7d85e66a52f-comuna.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 183706
+    },
+    {
+      "url": "https://getea.co/sp/920fa3f7828e4db6-estadao.webp",
+      "path": "sp/920fa3f7828e4db6-estadao.webp",
+      "method": "GET",
+      "via": "direct",
+      "type": "image/webp",
+      "size": 132922
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SP.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/CBN_SP.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SP.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SP.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ENERGIA_97_FM.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/ENERGIA_97_FM.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SP.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SP.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFM.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFM.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SP.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SP.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://getea.co/sp/294e14fcc9dcc3e0-vozes-pedal-2.mp3",
+      "path": "sp/294e14fcc9dcc3e0-vozes-pedal-2.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 92232
+    },
+    {
+      "url": "https://getea.co/sp/09c36a35a8276187-vozes-tv.mp3",
+      "path": "sp/09c36a35a8276187-vozes-tv.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 307272
+    },
+    {
+      "url": "https://getea.co/sp/ebc98ef6732abbba-vozes-rua.mp3",
+      "path": "sp/ebc98ef6732abbba-vozes-rua.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 405048
+    },
+    {
+      "url": "https://getea.co/sp/69701bbeda4f9917-vozes-pedal.mp3",
+      "path": "sp/69701bbeda4f9917-vozes-pedal.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 87696
+    },
+    {
+      "url": "https://getea.co/sp/06bb0007c53be14d-passos.mp3",
+      "path": "sp/06bb0007c53be14d-passos.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 102456
+    },
+    {
+      "url": "https://getea.co/activity.js?v=0fc126fc8aab",
+      "path": "activity__10nyamm.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 1648
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULO.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULO.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantes.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantes.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP.mp3",
+      "path": "_ext/playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP.mp3",
+      "method": "GET",
+      "via": "direct",
+      "type": "audio/mpeg",
+      "size": 32768
+    },
+    {
+      "url": "https://getea.co/sp/8a9df36f5960c994/thanks.js",
+      "path": "sp/8a9df36f5960c994/thanks.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 1227
+    },
+    {
+      "url": "https://getea.co/sp/110191ba717c91cc/health.js",
+      "path": "sp/110191ba717c91cc/health.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 9769
+    },
+    {
+      "url": "https://getea.co/sp/1096357b8bb3acfb/gamepad.js",
+      "path": "sp/1096357b8bb3acfb/gamepad.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 7486
+    },
+    {
+      "url": "https://getea.co/sp/56bf0d0df2367f64/save.js",
+      "path": "sp/56bf0d0df2367f64/save.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 9142
+    },
+    {
+      "url": "https://getea.co/sp/2554c6656da7d90a/driving.js",
+      "path": "sp/2554c6656da7d90a/driving.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 28072
+    },
+    {
+      "url": "https://getea.co/sp/031e6e180ae37f80/airport-life.js",
+      "path": "sp/031e6e180ae37f80/airport-life.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 2911
+    },
+    {
+      "url": "https://getea.co/sp/889c6ec1ec95aa56/camera.js",
+      "path": "sp/889c6ec1ec95aa56/camera.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 14036
+    },
+    {
+      "url": "https://getea.co/sp/9b0045e424451573/sculpture.js",
+      "path": "sp/9b0045e424451573/sculpture.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6114
+    },
+    {
+      "url": "https://getea.co/sp/023a74f62d5e0b71/wardrobe.js",
+      "path": "sp/023a74f62d5e0b71/wardrobe.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 1030
+    },
+    {
+      "url": "https://getea.co/sp/739c23831f617d54/dressing.js",
+      "path": "sp/739c23831f617d54/dressing.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 8667
+    },
+    {
+      "url": "https://getea.co/sp/0ebd680d8833a3ce/wardrobe.js",
+      "path": "sp/0ebd680d8833a3ce/wardrobe.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 11076
+    },
+    {
+      "url": "https://getea.co/sp/d8dbcfd0e1a2dbac/sectors.js",
+      "path": "sp/d8dbcfd0e1a2dbac/sectors.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 2410
+    },
+    {
+      "url": "https://getea.co/sp/890917a67cae07e4/skyline.js",
+      "path": "sp/890917a67cae07e4/skyline.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 15489
+    },
+    {
+      "url": "https://getea.co/sp/6c6bbff6a64f3fb6/stream.js",
+      "path": "sp/6c6bbff6a64f3fb6/stream.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 9488
+    },
+    {
+      "url": "https://getea.co/sp/5ca5218fa8a08f2d/daylight.js",
+      "path": "sp/5ca5218fa8a08f2d/daylight.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 10265
+    },
+    {
+      "url": "https://getea.co/sp/48235f4aaa919e72/road-signs.js",
+      "path": "sp/48235f4aaa919e72/road-signs.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 10992
+    },
+    {
+      "url": "https://getea.co/sp/2a94ec64f618c97f/speed-sites.js",
+      "path": "sp/2a94ec64f618c97f/speed-sites.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 344
+    },
+    {
+      "url": "https://getea.co/sp/e1a70ad9ecc58b31/speed-boards.js",
+      "path": "sp/e1a70ad9ecc58b31/speed-boards.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 7266
+    },
+    {
+      "url": "https://getea.co/sp/1a60998744d9fa87/sampa-campaigns.js",
+      "path": "sp/1a60998744d9fa87/sampa-campaigns.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 14914
+    },
+    {
+      "url": "https://getea.co/sp/c8dbf0b7af7124de/street-ads.js",
+      "path": "sp/c8dbf0b7af7124de/street-ads.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 11364
+    },
+    {
+      "url": "https://getea.co/sp/89923c589425fe77/street-lights.js",
+      "path": "sp/89923c589425fe77/street-lights.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 16657
+    },
+    {
+      "url": "https://getea.co/sp/5dd3b74e56b803b9/window-lights.js",
+      "path": "sp/5dd3b74e56b803b9/window-lights.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 9015
+    },
+    {
+      "url": "https://getea.co/sp/1565b6a52499e3e3/traffic.js",
+      "path": "sp/1565b6a52499e3e3/traffic.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 70846
+    },
+    {
+      "url": "https://getea.co/sp/ca97a6257e7b6b0c/characters.js",
+      "path": "sp/ca97a6257e7b6b0c/characters.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 66054
+    },
+    {
+      "url": "https://getea.co/sp/f25ad8171e57e600/avatar.js",
+      "path": "sp/f25ad8171e57e600/avatar.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 73828
+    },
+    {
+      "url": "https://getea.co/sp/2aaf38fc7ed21573/vehicle-lights.js",
+      "path": "sp/2aaf38fc7ed21573/vehicle-lights.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6733
+    },
+    {
+      "url": "https://getea.co/sp/034ffee06b2efdfe/render.js",
+      "path": "sp/034ffee06b2efdfe/render.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 46882
+    },
+    {
+      "url": "https://getea.co/sp/b7e522e2a65da53e/street-surfaces.js",
+      "path": "sp/b7e522e2a65da53e/street-surfaces.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 27052
+    },
+    {
+      "url": "https://getea.co/sp/8125405cbf683c56/street-furniture.js",
+      "path": "sp/8125405cbf683c56/street-furniture.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 22591
+    },
+    {
+      "url": "https://getea.co/sp/9c8abd4a973dc4da/dining.js",
+      "path": "sp/9c8abd4a973dc4da/dining.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6702
+    },
+    {
+      "url": "https://getea.co/sp/365a16646367519b/touch.js",
+      "path": "sp/365a16646367519b/touch.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 12572
+    },
+    {
+      "url": "https://getea.co/sp/9f61115b4b4dcebd/dialogue.js",
+      "path": "sp/9f61115b4b4dcebd/dialogue.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 8448
+    },
+    {
+      "url": "https://getea.co/sp/cd606c29ebf6d6e0/wallet.js",
+      "path": "sp/cd606c29ebf6d6e0/wallet.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 1116
+    },
+    {
+      "url": "https://getea.co/sp/8576a92cb8dbb93d/stories.js",
+      "path": "sp/8576a92cb8dbb93d/stories.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 10879
+    },
+    {
+      "url": "https://getea.co/sp/ea6720b4ad27da0e/location.js",
+      "path": "sp/ea6720b4ad27da0e/location.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 1420
+    },
+    {
+      "url": "https://getea.co/sp/e641c49edd849c5b/routing.js",
+      "path": "sp/e641c49edd849c5b/routing.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6093
+    },
+    {
+      "url": "https://getea.co/sp/c876401960490358/passengers.js",
+      "path": "sp/c876401960490358/passengers.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 32577
+    },
+    {
+      "url": "https://getea.co/sp/9cfe3ac13e74b0d7/bus-service.js",
+      "path": "sp/9cfe3ac13e74b0d7/bus-service.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 8733
+    },
+    {
+      "url": "https://getea.co/sp/5855fd6008e9a410/phone-camera.js",
+      "path": "sp/5855fd6008e9a410/phone-camera.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 12846
+    },
+    {
+      "url": "https://getea.co/sp/163b84019a57c8b9/phone.js",
+      "path": "sp/163b84019a57c8b9/phone.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 61529
+    },
+    {
+      "url": "https://getea.co/sp/534ce0406a6a1567/jobs.js",
+      "path": "sp/534ce0406a6a1567/jobs.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 20996
+    },
+    {
+      "url": "https://getea.co/sp/662c422e612a6557/arcade.js",
+      "path": "sp/662c422e612a6557/arcade.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 36560
+    },
+    {
+      "url": "https://getea.co/sp/21938501757021a8/hud.js",
+      "path": "sp/21938501757021a8/hud.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 37128
+    },
+    {
+      "url": "https://getea.co/sp/4aab34f37ee6d4d4/patrol.js",
+      "path": "sp/4aab34f37ee6d4d4/patrol.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 19079
+    },
+    {
+      "url": "https://getea.co/sp/f0dda55273141242/graffiti.js",
+      "path": "sp/f0dda55273141242/graffiti.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 4688
+    },
+    {
+      "url": "https://getea.co/sp/60f6dcba4cd4cd65/vegetation.js",
+      "path": "sp/60f6dcba4cd4cd65/vegetation.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 7679
+    },
+    {
+      "url": "https://getea.co/sp/f5a950cfc6e7e8ec/audio.js",
+      "path": "sp/f5a950cfc6e7e8ec/audio.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 40687
+    },
+    {
+      "url": "https://getea.co/sp/1f07016eced16e8c/session.js",
+      "path": "sp/1f07016eced16e8c/session.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 25191
+    },
+    {
+      "url": "https://getea.co/sp/72b786231053aa62/play.js",
+      "path": "sp/72b786231053aa62/play.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 10699
+    },
+    {
+      "url": "https://getea.co/sp/5b2bbe981df53f3a/terrenos-index.js",
+      "path": "sp/5b2bbe981df53f3a/terrenos-index.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 57459
+    },
+    {
+      "url": "https://getea.co/sp/f97579a752d3fb91/vegetacao-index.js",
+      "path": "sp/f97579a752d3fb91/vegetacao-index.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 29835
+    },
+    {
+      "url": "https://getea.co/sp/72d493f13f7c9e12/parcels.js",
+      "path": "sp/72d493f13f7c9e12/parcels.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6505
+    },
+    {
+      "url": "https://getea.co/sp/b72a33c1ebd28954/airliners.js",
+      "path": "sp/b72a33c1ebd28954/airliners.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 19333
+    },
+    {
+      "url": "https://getea.co/sp/6e231d43e63d2b9f/airport-terminal.js",
+      "path": "sp/6e231d43e63d2b9f/airport-terminal.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 17077
+    },
+    {
+      "url": "https://getea.co/sp/2c86214f38306459/jets.js",
+      "path": "sp/2c86214f38306459/jets.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 12263
+    },
+    {
+      "url": "https://getea.co/sp/27151154ce68d836/lane-paint.js",
+      "path": "sp/27151154ce68d836/lane-paint.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6744
+    },
+    {
+      "url": "https://getea.co/sp/fd1fe5cd6bae71c1/fuel-stations.js",
+      "path": "sp/fd1fe5cd6bae71c1/fuel-stations.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 5409
+    },
+    {
+      "url": "https://getea.co/sp/5d9038cd30dd10a4/cemeteries.js",
+      "path": "sp/5d9038cd30dd10a4/cemeteries.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 3386
+    },
+    {
+      "url": "https://getea.co/sp/c6f3ee83e7eff1a3/airport.js",
+      "path": "sp/c6f3ee83e7eff1a3/airport.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 127227
+    },
+    {
+      "url": "https://getea.co/sp/fc05a4441ddf8319/stadium-art.js",
+      "path": "sp/fc05a4441ddf8319/stadium-art.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6017
+    },
+    {
+      "url": "https://getea.co/sp/6d740dd4da60e753/time-trial.js",
+      "path": "sp/6d740dd4da60e753/time-trial.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 4791
+    },
+    {
+      "url": "https://getea.co/sp/f690a77ae50d08b6/street-races.js",
+      "path": "sp/f690a77ae50d08b6/street-races.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 16151
+    },
+    {
+      "url": "https://getea.co/sp/5c75861d2c328ae4/flight-schedule.js",
+      "path": "sp/5c75861d2c328ae4/flight-schedule.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 7878
+    },
+    {
+      "url": "https://getea.co/sp/b91642698cf6e985/gallery-fit.js",
+      "path": "sp/b91642698cf6e985/gallery-fit.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 3970
+    },
+    {
+      "url": "https://getea.co/sp/9935fe323a2527a9/resources.js",
+      "path": "sp/9935fe323a2527a9/resources.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 778230
+    },
+    {
+      "url": "https://getea.co/sp/288d50a59532ef74/fleet.js",
+      "path": "sp/288d50a59532ef74/fleet.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 160129
+    },
+    {
+      "url": "https://getea.co/sp/c72502c2ee29c109/mobility.js",
+      "path": "sp/c72502c2ee29c109/mobility.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 267619
+    },
+    {
+      "url": "https://getea.co/sp/f681a8fc8a466fd7/wires.js",
+      "path": "sp/f681a8fc8a466fd7/wires.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 329588
+    },
+    {
+      "url": "https://getea.co/sp/baaa7a436a39484c/landmarks.js",
+      "path": "sp/baaa7a436a39484c/landmarks.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 147871
+    },
+    {
+      "url": "https://getea.co/sp/f23c70d7fcb9b5e7/jau.js",
+      "path": "sp/f23c70d7fcb9b5e7/jau.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 345796
+    },
+    {
+      "url": "https://getea.co/sp/ad34d3ca9d8b6ffa/storefronts.js",
+      "path": "sp/ad34d3ca9d8b6ffa/storefronts.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 175778
+    },
+    {
+      "url": "https://getea.co/sp/9010c26051afcad0/galleries.js",
+      "path": "sp/9010c26051afcad0/galleries.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 30450
+    },
+    {
+      "url": "https://getea.co/sp/79e4e1cf9ccdbf54/flight-board.js",
+      "path": "sp/79e4e1cf9ccdbf54/flight-board.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 5515
+    },
+    {
+      "url": "https://getea.co/sp/089e8c88f81bae47/escalators.js",
+      "path": "sp/089e8c88f81bae47/escalators.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 3580
+    },
+    {
+      "url": "https://getea.co/sp/b01b1f931fac1ea9/gallery-art.js",
+      "path": "sp/b01b1f931fac1ea9/gallery-art.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 48582
+    },
+    {
+      "url": "https://getea.co/sp/1758cf6afdc12eba/station-doors.js",
+      "path": "sp/1758cf6afdc12eba/station-doors.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 1122826
+    },
+    {
+      "url": "https://getea.co/sp/c6df15bde6096704/rail.js",
+      "path": "sp/c6df15bde6096704/rail.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 37834
+    },
+    {
+      "url": "https://getea.co/sp/976aa05530236d35/transit.js",
+      "path": "sp/976aa05530236d35/transit.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 141880
+    },
+    {
+      "url": "https://getea.co/sp/a2754bd4dc24739c/water.js",
+      "path": "sp/a2754bd4dc24739c/water.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 35409
+    },
+    {
+      "url": "https://getea.co/sp/f8da7e1c84a3e2c9/water.js",
+      "path": "sp/f8da7e1c84a3e2c9/water.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 4996
+    },
+    {
+      "url": "https://getea.co/sp/f9fd48afe43a4478/rooftops.js",
+      "path": "sp/f9fd48afe43a4478/rooftops.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 24038
+    },
+    {
+      "url": "https://getea.co/sp/61a368c8ac5641b0/flight.js",
+      "path": "sp/61a368c8ac5641b0/flight.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 1966
+    },
+    {
+      "url": "https://getea.co/sp/3a62c0e552ec8079/helicopter.js",
+      "path": "sp/3a62c0e552ec8079/helicopter.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 9655
+    },
+    {
+      "url": "https://getea.co/sp/17dafdb3fd3ff798/services.js",
+      "path": "sp/17dafdb3fd3ff798/services.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 89348
+    },
+    {
+      "url": "https://getea.co/sp/dfbbb2743eff68c6/dispatch.js",
+      "path": "sp/dfbbb2743eff68c6/dispatch.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 20193
+    },
+    {
+      "url": "https://getea.co/sp/28ee75e922e74021/activity.js",
+      "path": "sp/28ee75e922e74021/activity.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 76758
+    },
+    {
+      "url": "https://getea.co/sp/health/8a158c256501/android/start",
+      "path": "sp/health/8a158c256501/android/start__POST_1x4dt7z.dat",
+      "method": "POST",
+      "via": "hook",
+      "type": "",
+      "size": 0
+    },
+    {
+      "url": "https://getea.co/sp/99996a4a495147aa/gangs.js",
+      "path": "sp/99996a4a495147aa/gangs.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 33360
+    },
+    {
+      "url": "https://getea.co/sp/cae7b7d6a5ff9fea/street-notes.js",
+      "path": "sp/cae7b7d6a5ff9fea/street-notes.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 7051
+    },
+    {
+      "url": "https://getea.co/sp/772e3b2d884156e3/recados.js",
+      "path": "sp/772e3b2d884156e3/recados.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6139
+    },
+    {
+      "url": "https://getea.co/sp/daf03d8df337faec/skaters.js",
+      "path": "sp/daf03d8df337faec/skaters.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 7738
+    },
+    {
+      "url": "https://getea.co/sp/f1214db1beea1499/sp-skate.js",
+      "path": "sp/f1214db1beea1499/sp-skate.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 412
+    },
+    {
+      "url": "https://getea.co/sp/912937e06578da31/cyclists.js",
+      "path": "sp/912937e06578da31/cyclists.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 6509
+    },
+    {
+      "url": "https://getea.co/sp/2d6936b7bffd1c75/bairros.js",
+      "path": "sp/2d6936b7bffd1c75/bairros.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 11868
+    },
+    {
+      "url": "https://getea.co/sp/4011ec72b299f21b/street-stories.js",
+      "path": "sp/4011ec72b299f21b/street-stories.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 8603
+    },
+    {
+      "url": "https://getea.co/sp/a7e2ed47348ff7b0/market.js",
+      "path": "sp/a7e2ed47348ff7b0/market.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 4482
+    },
+    {
+      "url": "https://getea.co/sp/d89395231aa6f2d0/street-events.js",
+      "path": "sp/d89395231aa6f2d0/street-events.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 18190
+    },
+    {
+      "url": "https://getea.co/sp/35362c64fad74469/sampa-scene.js",
+      "path": "sp/35362c64fad74469/sampa-scene.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 18809
+    },
+    {
+      "url": "https://getea.co/sp/d5d0042c5eccfe3d/ensaio.js",
+      "path": "sp/d5d0042c5eccfe3d/ensaio.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 900113
+    },
+    {
+      "url": "https://getea.co/sp/ed685c7133fe3b9d/alvares.js",
+      "path": "sp/ed685c7133fe3b9d/alvares.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 195502
+    },
+    {
+      "url": "https://getea.co/sp/8dec7d64ef8233a1/obras.js",
+      "path": "sp/8dec7d64ef8233a1/obras.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 933142
+    },
+    {
+      "url": "https://getea.co/sp/fb07972ea856e3d3/corridors.js",
+      "path": "sp/fb07972ea856e3d3/corridors.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 1900143
+    },
+    {
+      "url": "https://getea.co/activity",
+      "path": "activity.json",
+      "method": "GET",
+      "via": "hook",
+      "type": "application/json; charset=utf-8",
+      "size": 15
+    },
+    {
+      "url": "https://getea.co/sp/sectors/-1_-1-7b3ef3bfa6a5.js",
+      "path": "sp/sectors/-1_-1-7b3ef3bfa6a5.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 457390
+    },
+    {
+      "url": "https://getea.co/sp/terrenos/-1_-1-cca2e43d3b5a.js",
+      "path": "sp/terrenos/-1_-1-cca2e43d3b5a.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 43258
+    },
+    {
+      "url": "https://getea.co/sp/vegetacao/-1_-1-164990bc55cb.js",
+      "path": "sp/vegetacao/-1_-1-164990bc55cb.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 79802
+    },
+    {
+      "url": "https://getea.co/sp/sectors/-1_0-f3e33ba16268.js",
+      "path": "sp/sectors/-1_0-f3e33ba16268.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 438662
+    },
+    {
+      "url": "https://getea.co/sp/terrenos/-1_0-41e97c82e141.js",
+      "path": "sp/terrenos/-1_0-41e97c82e141.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 34490
+    },
+    {
+      "url": "https://getea.co/sp/vegetacao/-1_0-0d2097315fe5.js",
+      "path": "sp/vegetacao/-1_0-0d2097315fe5.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 72578
+    },
+    {
+      "url": "https://getea.co/sp/terrenos/0_-1-8b56de1e8fe9.js",
+      "path": "sp/terrenos/0_-1-8b56de1e8fe9.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 35150
+    },
+    {
+      "url": "https://getea.co/sp/vegetacao/0_-1-a25f08cf01ec.js",
+      "path": "sp/vegetacao/0_-1-a25f08cf01ec.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 73406
+    },
+    {
+      "url": "https://getea.co/sp/terrenos/0_0-e9593cc91ca8.js",
+      "path": "sp/terrenos/0_0-e9593cc91ca8.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 45810
+    },
+    {
+      "url": "https://getea.co/sp/vegetacao/0_0-d30ab62ca78d.js",
+      "path": "sp/vegetacao/0_0-d30ab62ca78d.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 75974
+    },
+    {
+      "url": "https://getea.co/sp/sectors/0_-1-fe97a5ce2d2a.js",
+      "path": "sp/sectors/0_-1-fe97a5ce2d2a.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 422838
+    },
+    {
+      "url": "https://getea.co/sp/sectors/0_0-dde1feece06e.js",
+      "path": "sp/sectors/0_0-dde1feece06e.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 467618
+    },
+    {
+      "url": "https://getea.co/sp/health/8a158c256501/android/ready",
+      "path": "sp/health/8a158c256501/android/ready__POST_1q9txqu.dat",
+      "method": "POST",
+      "via": "hook",
+      "type": "",
+      "size": 0
+    },
+    {
+      "url": "https://getea.co/activity",
+      "path": "activity__POST_1yn0ywb.dat",
+      "method": "POST",
+      "via": "hook",
+      "type": "",
+      "size": 0
+    },
+    {
+      "url": "https://getea.co/sp/9b525355c39e73f8-vozes-grupo-elenco-28.mp3",
+      "path": "sp/9b525355c39e73f8-vozes-grupo-elenco-28.mp3",
+      "method": "GET",
+      "via": "hook",
+      "type": "audio/mpeg",
+      "size": 462908
+    },
+    {
+      "url": "https://getea.co/sp/health/8a158c256501/android/probe",
+      "path": "sp/health/8a158c256501/android/probe__POST_1i8zr15.dat",
+      "method": "POST",
+      "via": "hook",
+      "type": "",
+      "size": 0
+    },
+    {
+      "url": "https://getea.co/sp/f0fadbe2446a2247-vozes-grupo-elenco.mp3",
+      "path": "sp/f0fadbe2446a2247-vozes-grupo-elenco.mp3",
+      "method": "GET",
+      "via": "hook",
+      "type": "audio/mpeg",
+      "size": 394800
+    },
+    {
+      "url": "https://getea.co/sp/35161527ab4b7d2f/routes.js",
+      "path": "sp/35161527ab4b7d2f/routes.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 3712661
+    },
+    {
+      "url": "https://getea.co/sp/548273f07f322063/routes.js",
+      "path": "sp/548273f07f322063/routes.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 3712661
+    },
+    {
+      "url": "https://getea.co/sp/e19ed01c527486ec/routes.js",
+      "path": "sp/e19ed01c527486ec/routes.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 3712661
+    },
+    {
+      "url": "https://getea.co/sp/3e5b403ecd0c04f8/routes.js",
+      "path": "sp/3e5b403ecd0c04f8/routes.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 3712661
+    },
+    {
+      "url": "https://getea.co/sp/84945b46e9c990a3/routes.js",
+      "path": "sp/84945b46e9c990a3/routes.js",
+      "method": "GET",
+      "via": "direct",
+      "type": "text/javascript; charset=utf-8",
+      "size": 3712381
+    }
+  ],
+  "sourcemapFiles": 0,
+  "failed": [
+    {
+      "url": "https://getea.co/cdn-cgi/rum?",
+      "status": 405
+    }
+  ]
+}

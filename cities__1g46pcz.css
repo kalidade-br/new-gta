@@ -1,0 +1,53 @@
+@font-face{font-family:Frevo;src:url("frevo.woff") format("woff");font-display:swap}
+body{
+  margin:0;height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto;
+  background:#000;
+}
+.cities{
+  display:flex;overflow:hidden;container-type:size;
+  font:normal min(1.95vw,5vh)/1 Frevo,monospace;text-transform:uppercase;
+}
+footer{
+  padding:11px max(16px,env(safe-area-inset-right)) calc(11px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
+  color:#c8c8c8;font:normal clamp(10px,.83vw,12px)/1.5 Frevo,monospace;
+  display:flex;align-items:center;justify-content:space-between;gap:clamp(16px,5vw,56px);
+  text-align:left;text-wrap:pretty;
+}
+footer a{color:white;text-underline-offset:3px;padding:12px 0 12px 8px;margin-block:-10px}
+footer a:is(:hover,:focus-visible){color:#ffcb54}
+.city{
+  flex:1 1 0;min-width:0;min-height:0;
+  display:grid;place-items:center;position:relative;
+  touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+}
+.sp{background:#473665}
+.recife{background:#0b48ba}
+.rio{background:#ea641e;color:white}
+.city img{display:block;width:min(85%,100dvh);user-select:none;pointer-events:none}
+.rio img{opacity:.69}
+.rio span{
+  position:absolute;top:calc(50% + min(9.7vw,34dvh));
+  letter-spacing:.32em;padding-left:.32em;
+}
+.city:focus-visible{outline:4px solid white;outline-offset:-7px}
+/* Align the caps while leaving room for each city's different descenders. */
+@media(min-width:741px) and (orientation:landscape){
+  .sp img{transform:translateY(-15%)}
+  .recife img{transform:translateY(-24%)}
+  .rio img{transform:translateY(-9%)}
+}
+@media(max-width:740px),(orientation:portrait){
+  .cities{flex-direction:column;font-size:min(4.2vw,2.1dvh)}
+  .city img{width:min(70vw,36dvh);width:min(70vw,36cqh)}
+  .rio img{transform:translateY(-12%)}
+  .rio span{top:calc(50% + min(23vw,11.9dvh));top:calc(50% + min(23vw,11.9cqh))}
+}
+@media(prefers-reduced-motion:no-preference){
+  .city{transition:flex-grow .42s cubic-bezier(.22,1,.36,1)}
+  .city img{transition:scale .35s,filter .35s}
+  a.city:active img{scale:.96}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  a.city:is(:hover,:focus-visible){flex-grow:1.28}
+  a.city:is(:hover,:focus-visible) img{filter:drop-shadow(0 .2em 0 #08092a45)}
+}

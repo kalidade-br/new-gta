@@ -1,0 +1,32 @@
+@font-face{font-family:Frevo;src:url("frevo.woff") format("woff");font-display:swap}
+html:has(#age){background:#000;color:#fff}
+#age:not([hidden]){
+  --gold:#ffcf0b;
+  position:fixed;inset:0;display:grid;place-content:center;justify-items:center;
+  background:#000;color:white;gap:1.1em;text-transform:uppercase;
+  font:normal min(3.5vw,5.5vh,54px)/1.1 Frevo,monospace;
+}
+#age img{width:12.6em;height:auto}
+#age header{text-align:center}
+#age h1{font:inherit;font-size:1.25em;margin:0}
+#age p{margin:.65em 0 0;color:#ccc;font-size:max(13px,.72em)}
+#age strong{font-weight:inherit;color:var(--gold)}
+#age div{display:flex;gap:.5em;width:15.8em}
+#age button{
+  --edge:#2e2e30;--face:#505054;--step:.38em;
+  position:relative;isolation:isolate;flex:1;cursor:pointer;
+  appearance:none;border:none;background:var(--edge);color:#fff;
+  padding:.8em 0 calc(.8em + var(--step));font:inherit;font-size:.87em;line-height:1;min-height:44px;
+  text-transform:inherit;touch-action:manipulation;
+  clip-path:polygon(0 .12em,.12em .12em,.12em 0,calc(100% - .12em) 0,calc(100% - .12em) .12em,100% .12em,
+    100% calc(100% - .12em),calc(100% - .12em) calc(100% - .12em),calc(100% - .12em) 100%,
+    .12em 100%,.12em calc(100% - .12em),0 calc(100% - .12em));
+}
+#age button::before{content:"";position:absolute;z-index:-1;inset:0 0 var(--step);background:var(--face);clip-path:inherit}
+#age [value=yes]{--edge:#c04e05;--face:var(--gold);color:#080808}
+#age button:focus-visible{outline:.065em solid currentColor;outline-offset:-.15em}
+#age button:hover{filter:brightness(1.15)}
+#age button:active{translate:0 .12em}
+@media(max-aspect-ratio:4/3){
+  #age:not([hidden]){font-size:min(5.6vw,5.5dvh)}
+}

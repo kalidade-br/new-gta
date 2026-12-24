@@ -1,0 +1,88 @@
+/* Keep the title art and existing save and confirmation menus in charge. */
+#loading[data-bonde] .save-menu div{gap:.9em}
+#loading[data-bonde] .save-menu a{
+  display:inline-grid;place-items:center;padding:.55em 1em;
+  color:white;background:#181831;border:2px solid #fff3d7;
+  text-decoration:none;box-shadow:0 4px #100f26;touch-action:manipulation;
+}
+#loading[data-bonde] .save-menu:not([data-start],[data-resuming]) a{display:none}
+#loading[data-bonde] .save-menu a:hover{background:#333466}
+#loading[data-bonde] .save-menu a:focus-visible{outline:3px solid #50efd1;outline-offset:4px}
+#loading[data-bonde] .save-menu[data-start] :is(button,a){
+  min-width:11.8em;padding:.68em .8em;font-size:1.1em;
+}
+@media(max-width:560px) and (orientation:portrait){
+  #loading[data-bonde] .save-menu div{flex-direction:column;align-items:center;gap:15px}
+  #loading[data-bonde] .save-menu :is(button,a){width:min(85vw,18rem);min-height:44px}
+  #loading[data-bonde] .save-menu{bottom:max(55px,calc(46px + env(safe-area-inset-bottom)))}
+  #loading[data-bonde] .save-menu p{font-size:.87em;max-width:93vw}
+}
+@media(orientation:landscape) and (max-height:530px){
+  #loading[data-bonde] .save-menu{font-size:clamp(11px,2vw,15px);top:auto;bottom:max(9%,32px);transform:none}
+  #loading[data-bonde] .save-menu div{gap:.6em}
+}
+
+/* Keep the play buttons in place when the optional activity total arrives. */
+#loading[data-bonde] .save-menu:not([data-start],[data-resuming]) #city-bar{display:none}
+#city-bar:not([hidden]){
+  position:absolute;bottom:calc(100% + 15px);left:50%;transform:translateX(-50%);
+  display:flex;align-items:center;width:max-content;white-space:nowrap;
+  color:#fff6de;background:#101024ed;border:2px solid #0a091a;
+  box-shadow:inset 0 0 0 1px #fff3d733,0 3px #09091599;
+  font:normal clamp(11px,1.8vmin,16px)/1.1 Frevo,monospace;text-shadow:none;
+}
+#city-count:not([hidden]),#loading #city-bar button{display:flex;align-items:center;gap:.55em;padding:0 .9em}
+#city-count:not([hidden]){border-right:1px solid #fff4d666}
+#city-bar svg{flex:none;width:1.26em;height:1.26em;fill:currentColor}
+#city-count svg{color:#60f4d0}
+@media(max-width:375px){
+  #city-bar:not([hidden]){font-size:clamp(9px,2.9vw,11px)}
+  #city-count:not([hidden]),#loading #city-bar button{gap:.35em;padding-inline:.55em}
+}
+#loading #city-bar button{
+  width:auto;min-width:0;min-height:clamp(34px,5.4vmin,46px);
+  font:inherit;background:none;color:#ffdd5e;border:none;border-radius:0;box-shadow:none;
+}
+#loading #city-bar button:is(:hover,:focus-visible){background:#ffde521a;transform:none;color:white}
+#loading #city-bar button:focus-visible{outline:2px solid #56efd5}
+#city-bar[data-city=rio]{bottom:auto;top:calc(100% + 19px)}
+@media(orientation:portrait){
+  #city-bar[data-city=rio]{position:fixed;top:auto;bottom:calc(16px + env(safe-area-inset-bottom))}
+}
+@media(orientation:portrait) and (max-height:665px){
+  #loading .save-menu[data-start] #city-bar:not([data-city=rio]){position:fixed;top:40%;bottom:auto}
+}
+@media(orientation:landscape) and (max-height:530px){
+  #city-bar:not([hidden]){bottom:calc(100% + 10px);top:auto}
+}
+#city-news{
+  --accent:#60f4d0;box-sizing:border-box;margin:auto;padding:0;
+  width:min(460px,calc(100vw - 34px));max-height:calc(100dvh - 34px);
+  background:#16152e;color:#fff4dc;border:3px solid #0b0b20;
+  box-shadow:0 0 0 3px #fff4dc,0 0 0 6px #0b0b20,7px 8px 0 4px #0b0b20;
+  font:normal clamp(13px,3.8vw,16px)/1.45 Frevo,monospace;text-align:left;
+}
+#city-news[open]{display:flex;flex-direction:column}
+#city-news[data-city=sp]{--accent:#c6aeff}
+#city-news[data-city=rio]{--accent:#ffab64}
+#city-news::backdrop{background:#08071bc9}
+#city-news header{background:#0e0e22;padding:1.15em 1.4em}
+#city-news header span{font-size:.83em;color:var(--accent)}
+#city-news h2{margin:.25em 0 0;color:#ffdb45;font:inherit;font-size:1.32em;line-height:1.2;text-shadow:0 3px #6b3625}
+#city-news article{overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;padding:1.25em 1.4em}
+#city-news section+section{margin-top:1.35em;padding-top:1.1em;border-top:2px solid #ffffff25}
+#city-news h3{margin:0 0 .65em;color:var(--accent);font:inherit}
+#city-news ul{padding:0 0 0 1.1em;list-style:square;margin:0;font:normal 1em/1.45 system-ui,sans-serif}
+#city-news li::marker{color:var(--accent)}
+#city-news li+li{margin-top:.65em}
+#city-news form{margin:0;padding:.6em 1em 1.3em;text-align:center}
+#city-news button{
+  cursor:pointer;background:#ffdb45;color:#15132d;font:inherit;padding:.45em 1.65em;
+  min-height:42px;border:2px solid #fff2af;box-shadow:inset 0 -4px #df9120,0 4px #07071b;
+}
+#city-news button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-height:500px){
+  #city-news header{padding:.75em 1.4em}
+  #city-news header span{display:none}
+  #city-news form{padding:.5em 1em .85em}
+}
