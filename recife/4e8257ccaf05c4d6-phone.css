@@ -1,0 +1,360 @@
+/* Only the summoned handset owns these styles. */
+#ride-phone{--t:clamp(13px,min(1.95dvh,4.12vw),16px);position:fixed;inset:auto max(22px,3.4vw) max(18px,4.1dvh) auto;margin:0;width:min(362px,93vw,48dvh);height:min(730px,91dvh);max-width:100vw;max-height:100dvh;padding:0;border:7px solid #111216;outline:2px solid #787c80;border-radius:3em;overflow:hidden;background:white;color:#090909;font:500 var(--t)/1.26 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;box-shadow:0 0 0 4px #202226,0 18px 65px #040b1780;letter-spacing:-.018em}
+#ride-phone::backdrop{background:linear-gradient(90deg,#06101904,#0610191a 50%,#06101944)}
+#ride-phone *{box-sizing:border-box}
+#ride-phone :is(button,input){appearance:none;border:0;background:none;font:inherit;color:inherit;letter-spacing:inherit;cursor:pointer;margin:0;padding:0;text-align:left}
+#ride-phone button:focus-visible{outline:2px solid #2969f3;outline-offset:-3px}
+#ride-phone button:active{opacity:.65}
+#ride-phone .rf-status{display:flex;align-items:center;padding:0 4px 0 9%;font-size:.93em;font-weight:700;justify-content:space-between;height:2.8em;position:relative}
+#ride-phone .rf-status>svg{margin-left:auto;width:min(17%,58px)}
+#ride-phone .rf-status .rf-dismiss{
+  display:grid;place-items:center;width:44px;height:100%;margin-right:3px;
+  color:inherit;line-height:1;flex:none
+}
+#ride-phone .rf-dismiss span{
+  display:grid;place-items:center;border-radius:50%;width:26px;height:26px;
+  font:500 23px/1 Arial,sans-serif;background:#8883
+}
+#ride-phone .rf-dismiss:is(:active,:hover) span{background:#8886}
+#ride-phone .rf-island{position:absolute;left:50%;top:6px;transform:translateX(-50%);background:#070707;width:min(26%,6.95em);height:1.85em;border-radius:40px}
+#ride-phone .rf-island:after{content:'';position:absolute;width:7px;height:7px;background:#161924;box-shadow:inset 1px 1px 3px #25263c;right:9px;top:calc(50% - 3px);border-radius:50%}
+#ride-phone svg{display:block;flex-shrink:0}
+#ride-phone .rf-main{height:calc(100% - 4.2em);display:flex;flex-direction:column;isolation:isolate;overflow:auto;scrollbar-width:none}
+#ride-phone .rf-close{position:absolute;bottom:0;left:0;width:100%;height:1.55em;display:grid;place-items:center}
+#ride-phone .rf-close:after{content:'';width:35%;height:5px;background:#101010;border-radius:4px}
+#ride-phone .rf-header{display:flex;align-items:center;justify-content:space-between;padding:.44em 1.12em .97em;gap:.6em}
+#ride-phone .rf-brand{font-size:2.22em;font-weight:600;letter-spacing:-.077em}
+#ride-phone .rf-header b:not(.rf-brand){font-size:1.18em}
+#ride-phone .rf-circle{height:2.15em;width:2.15em;border-radius:50%;background:#eee;display:grid;place-items:center;flex:none}
+#ride-phone .rf-search{display:flex;align-items:center;gap:.6em;background:#efefef;border-radius:2em;margin:0 1.05em .6em;padding:.95em .95em}
+#ride-phone .rf-search input{font-size:1.12em;font-weight:600;outline:0;min-width:0;flex:1;cursor:text}
+#ride-phone input::placeholder{color:#555}
+#ride-phone .rf-results{padding:0 1.08em;overflow:auto;scrollbar-width:none;flex-shrink:0}
+#ride-phone .rf-results button{display:flex;width:100%;align-items:center;gap:.84em;position:relative}
+#ride-phone .rf-results button:hover{background:#f8f8f8}
+#ride-phone .rf-results .rf-copy{display:flex;flex:1;flex-direction:column;min-width:0;padding:.87em 0;border-bottom:1px solid #e8e8e8}
+#ride-phone .rf-copy>*{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ride-phone b{font-weight:620}
+#ride-phone small{display:block;font-size:.85em;line-height:1.44;color:#646464;margin-top:.14em}
+#ride-phone .rf-map{position:relative;flex:1 0 9.6em;background:#ebebe8;overflow:hidden}
+#ride-phone .rf-map canvas{display:block;position:absolute;width:100%;height:100%;inset:0}
+#ride-phone .rf-inset{margin:0 1.06em;border-radius:.93em;min-height:8.5em}
+#ride-phone h2{font-size:1.37em;letter-spacing:-.035em;line-height:1.13;margin:1em .78em .62em}
+#ride-phone .rf-tabs{display:flex;justify-content:space-around;gap:.3em;padding-top:.64em;margin-top:.75em;border-top:1px solid #eee}
+#ride-phone .rf-tabs button{display:grid;place-items:center;gap:.35em;font-size:.78em;color:#777;font-weight:600}
+#ride-phone .rf-tabs .on{color:#000}
+#ride-phone .rf-trip{display:flex;align-items:center;gap:.73em;padding:.63em 1.1em;min-height:3.5em;border-top:1px solid #eee}
+#ride-phone .rf-trip .rf-copy{min-width:0;display:flex;flex-direction:column}
+#ride-phone .rf-back{position:absolute;top:.8em;left:.8em;background:white;box-shadow:0 2px 6px #0002}
+#ride-phone .rf-sheet{background:#fff;padding:0 1em .3em;border-radius:1.35em 1.35em 0 0;margin-top:-.85em;position:relative}
+#ride-phone .rf-sheet h2{margin:.77em 0 .52em}
+#ride-phone .rf-choice{display:flex;width:100%;gap:.68em;align-items:center;border:2px solid transparent;border-radius:.92em;padding:.68em .6em}
+#ride-phone .rf-choice[aria-pressed=true]{border-color:#000}
+#ride-phone .rf-choice strong{margin-left:auto;white-space:nowrap}
+#ride-phone .rf-choice svg{width:4.37em}
+#ride-phone .rf-confirm{border-radius:.6em;width:100%;background:#050505;color:white;text-align:center;padding:.95em .5em;font-size:1.05em;font-weight:600;margin-top:.46em}
+#ride-phone .rf-confirm:disabled{background:#ccc;color:#666}
+#ride-phone .rf-summary{display:flex;gap:.5em;align-items:center;justify-content:space-between;margin:.56em .25em;font-size:.91em}
+#ride-phone .rf-message{padding:.94em 1.15em;line-height:1.45;color:#454545}
+#ride-phone .rf-track{color:#555;background:#eee}
+#ride-phone .rf-track i{display:block;height:.25em;width:0;background:#0966e3;transition:width .35s}
+@media(max-width:550px),(max-height:500px){#ride-phone{inset:0;margin:auto;width:min(365px,94vw);height:min(95dvh,720px)}}
+@media(max-height:670px){#ride-phone .rf-map{flex-basis:8.1em}#ride-phone .rf-results .rf-copy{padding:.62em 0}#ride-phone .rf-sheet h2{margin:.6em 0 .43em}#ride-phone .rf-header{padding:.1em 1em .42em}}
+#ride-phone .rf-skip{width:100%;text-align:center;padding:.78em 0;font-weight:650;margin-top:.45em;border-radius:.6em;background:#e3efff;color:#114fba}#scene{transition:opacity .18s}
+#ride-phone .rf-pickup{position:absolute;top:1em;left:4.6em;right:1em;border-radius:1.6em;background:#fff;box-shadow:0 2px 7px #0002;display:flex;align-items:center;gap:.53em;font-size:.82em;padding:.7em .9em;max-height:3.5em;overflow:hidden}
+#ride-phone .rf-origin:not([hidden]){display:flex;align-items:center;gap:.95em;margin:.2em 1.1em .55em;padding:0 1.1em;position:relative;height:1.85em}
+#ride-phone .rf-origin span{width:.73em;height:.73em;border-radius:50%;background:#1567d5;box-shadow:0 0 0 .22em #d4e5fd;flex:none}
+#ride-phone .rf-origin b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.93em;font-weight:500}
+#ride-phone .rf-typing .rf-search{border-radius:.64em;position:relative;padding-left:2.75em;box-shadow:inset 0 0 0 2px #111}
+#ride-phone .rf-typing .rf-search svg{display:none}
+#ride-phone .rf-typing .rf-search:before{content:'';position:absolute;left:1.23em;width:.66em;height:.66em;background:black}
+#ride-phone .rf-typing .rf-search:after{content:'';position:absolute;height:1.65em;width:1px;bottom:calc(50% + .52em);left:1.56em;background:#717171}
+#ride-phone .rf-typing .rf-inset{margin-top:1em}
+@media(max-height:500px) and (min-width:550px){
+  #ride-phone{width:min(92vw,690px);border-radius:2em}
+  #ride-phone .rf-main:has(.rf-sheet){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}
+  #ride-phone .rf-map:not(.rf-inset){height:100%;min-height:17em}
+  #ride-phone .rf-sheet{margin:0}
+  #ride-phone .rf-sheet h2{font-size:1.18em}
+  #ride-phone .rf-choice{padding:.35em .45em}
+  #ride-phone .rf-trip{padding:.32em;min-height:2.7em}
+  #ride-phone .rf-summary{margin:.28em 0}
+  #ride-phone .rf-confirm{margin-top:.2em;padding:.7em}
+}
+#ride-phone.rf-launch{
+  background:linear-gradient(#09112866,transparent 28%,transparent 54%,#091128a6 82%),
+    var(--rf-portrait,none) center/cover,#152340 var(--phone-wallpaper,linear-gradient(158deg,#1a466b,#26889c 48%,#edb562)) center/cover;
+  color:white
+}
+#ride-phone.rf-launch .rf-status svg{fill:white}
+#ride-phone.rf-launch .rf-close:after{background:white}
+#ride-phone .rf-lock{text-align:center;color:#fff;font-weight:500;text-shadow:0 1px 10px #17133145;margin:7% 5% auto;line-height:1.04}
+#ride-phone .rf-lock time{font-size:5.1em;letter-spacing:-.075em;display:block;font-weight:550}
+#ride-phone .rf-lock span{font-size:1.03em;display:block;margin-top:.52em}
+#ride-phone .rf-party{
+  align-self:center;display:flex;align-items:center;gap:.55em;flex:none;
+  min-height:42px;padding:.55em 1em;color:white;background:#101931dd;
+  border:1px solid #ffffff59;border-radius:2em;font-weight:650;box-shadow:0 2px 6px #10112533
+}
+#ride-phone .rf-party svg{color:#7df6d9}
+#ride-phone .rf-friends{padding:1em 1.5em;background:#f5f7fb;color:#152341;overflow-y:auto}
+#ride-phone .rf-friends .rf-return{display:flex;align-items:center;gap:.35em;color:#205cac;min-height:40px}
+#ride-phone .rf-friends section{margin:auto 0;line-height:1.45}
+#ride-phone .rf-friends h2{margin:.5em 0;line-height:1.1;letter-spacing:-.04em}
+#ride-phone .rf-friends .rf-create{padding:.85em;width:100%;text-align:center;border-radius:1em;background:#142343;color:white;font-weight:650}
+#ride-phone .rf-friends small{display:block;color:#a52742;margin-top:.5em}
+@media(max-height:500px){
+  #ride-phone .rf-party{min-height:36px;padding-block:.3em}
+  #ride-phone .rf-friends{padding:.3em 1.4em}
+  #ride-phone .rf-friends p{margin:.4em 0}
+}
+#ride-phone .rf-apps{display:flex;justify-content:space-between;gap:.25em;margin:1em .72em .45em;border-radius:1.75em;padding:.91em .8em .74em;background:#d3d5ff26;border:1px solid #fff2;backdrop-filter:blur(16px)}
+#ride-phone .rf-apps button{color:white;display:flex;flex-direction:column;gap:.48em;align-items:center;position:relative;flex:1}
+#ride-phone .rf-apps i{width:92%;max-width:3.85em;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;border-radius:24%;background:#020202;box-shadow:0 2px 6px #1e123529}
+#ride-phone .rf-apps span{font-size:.78em;text-shadow:0 1px 3px #15113180}
+#ride-phone .rf-apps strong{font:600 1.31em Arial;letter-spacing:-.08em}
+#ride-phone .rf-apps svg{width:100%;height:auto}
+#ride-phone .rf-live:after{content:'';position:absolute;width:.83em;height:.83em;border-radius:100%;top:-.18em;right:2%;background:#ff4245;box-shadow:0 1px 3px #2223}
+#ride-phone .rf-search input{font-size:max(16px,1.12em)}
+@media(max-height:500px) and (min-width:550px){#ride-phone.rf-launch{width:min(365px,94vw)}#ride-phone .rf-lock{margin-top:1%}#ride-phone .rf-lock time{font-size:3.6em}#ride-phone .rf-apps i{max-width:3.05em}}
+#ride-phone .rf-apps{margin-inline:1.65em}
+#ride-phone [data-app=cash] i{background:linear-gradient(145deg,#ad27fc,#7500cc)}
+#ride-phone.rf-bank{--purple:#820ad1;--pale:#f1f2f6;color:#19191b}
+#ride-phone.rf-bank :is(.rf-header,.rf-status,.rf-greet){background:var(--purple);color:white;fill:white}
+#ride-phone.rf-bank .rf-header{padding:.65em 1.3em}
+#ride-phone.rf-bank .rf-circle{background:#ffffff29;width:2.48em;height:2.48em}
+#ride-phone .rf-privacy{padding:.5em}
+#ride-phone .rf-greet{font-size:1.3em;letter-spacing:-.035em;font-weight:650;padding:.7em 1em 1.2em}
+#ride-phone .rf-funds{margin:1.45em 1.3em .92em;font-weight:600}
+#ride-phone .rf-funds strong{display:block;font-weight:620;font-size:1.82em;letter-spacing:-.052em;margin-top:.35em}
+#ride-phone .rf-filters{display:flex;gap:.5em;padding:.4em 1.2em 1.4em;border-bottom:2px solid var(--pale)}
+#ride-phone .rf-filters button{background:var(--pale);padding:.75em 1.13em;font-size:.83em;border-radius:2em;font-weight:600}
+#ride-phone .rf-filters [aria-pressed=true]{color:var(--purple);background:#f2e3ff}
+#ride-phone.rf-bank h2{font-size:1.13em;margin:1.28em 1.15em .3em}
+#ride-phone .rf-ledger{margin:.4em 1.27em;color:#555;line-height:1.4}
+#ride-phone .rf-entry{display:flex;align-items:center;gap:.7em;padding:.93em 0;border-bottom:1px solid #ededf0;font-size:.91em;color:#212126}
+#ride-phone .rf-entry strong{margin-left:auto;white-space:nowrap;font-weight:600}
+#ride-phone .rf-entry i{display:grid;place-items:center;flex:none;border-radius:50%;background:var(--pale);width:2.52em;height:2.52em}
+#ride-phone .credit i{color:var(--purple);background:#f5edff}
+#ride-phone .credit strong{color:#087d59}
+#ride-phone.rf-maps{background:#e9f0f7}
+#ride-phone .rf-atlas{position:relative;overflow:hidden;color:#263340}
+#ride-phone .rf-atlas .rf-map{height:100%;min-height:0}
+#ride-phone .rf-atlas .rf-map-credit{position:absolute;bottom:6.9em;left:1em;color:#374354;background:#ffffffe8;border-radius:3px;padding:2px 4px;font-size:.76em}
+#ride-phone .rf-atlas canvas{touch-action:none;cursor:grab}
+#ride-phone .rf-atlas canvas:active{cursor:grabbing}
+#ride-phone .rf-atlas :is(.rf-find,.rf-results,.rf-info,.rf-zoom button){background:white;box-shadow:0 2px 7px #14263841}
+#ride-phone .rf-find{position:absolute;inset:.58em .69em auto;border-radius:2em;display:flex;align-items:center;gap:.6em;padding:0 1em 0 .25em;color:#35556b}
+#ride-phone .rf-find input{flex:1;min-width:0;font-size:16px;outline:none;cursor:text}
+#ride-phone .rf-find button{padding:.85em}
+#ride-phone .rf-atlas .rf-results{position:absolute;top:4.32em;left:.7em;right:.7em;max-height:calc(100% - 5.05em);z-index:2;border-radius:1.1em;overscroll-behavior:contain;padding:0 .95em}
+#ride-phone .rf-atlas .rf-results button>svg{color:#ce4546}
+#ride-phone .rf-atlas .rf-results:empty{display:none}
+#ride-phone .rf-zoom{position:absolute;right:.83em;bottom:6.35em;display:grid;gap:.21em}
+#ride-phone .rf-zoom button{font-size:1.43em;width:1.8em;height:1.8em;border-radius:50%;display:grid;place-items:center;color:#26455a}
+#ride-phone .rf-zoom button:last-child{background:#fff;color:#116bce;margin-top:.25em}
+#ride-phone .rf-report{position:absolute;bottom:8em;left:.94em;display:flex;align-items:center;gap:.5em;
+  min-height:44px;padding:.62em .94em;border-radius:1.2em;font-size:.92em;font-weight:700;color:#30220b;background:#ffbc49;box-shadow:0 2px 6px #14263836;text-align:left}
+#ride-phone .rf-report small{display:block;font-size:.85em;font-weight:500}
+#ride-phone .rf-report:active{background:#ffcf79}
+#ride-phone .rf-info{position:absolute;bottom:.4em;left:.58em;right:.58em;border-radius:1.1em;padding:.9em 1em;display:flex;align-items:center;gap:.58em}
+#ride-phone .rf-info div{flex:1;min-width:0}
+#ride-phone .rf-info b{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;letter-spacing:-.025em;margin-top:.12em}
+#ride-phone .rf-info small{font-weight:600;color:#137067;font-size:.8em;margin:0}
+#ride-phone .rf-info .rf-route{background:#1264c7;color:white;padding:.75em 1em;border-radius:2.2em;font-weight:650;font-size:.91em}
+@media(max-height:500px){
+  #ride-phone .rf-zoom{display:flex;bottom:5.75em}
+  #ride-phone .rf-zoom button:last-child{margin:0}
+  #ride-phone .rf-report{bottom:6.25em;min-height:36px;border-radius:50%;padding:.68em}
+  #ride-phone .rf-report span{position:absolute;width:1px;height:1px;overflow:hidden}
+}
+/* Rider and delivery apps stay on the same home screen as the passenger app. */
+#ride-phone .rf-drivers{background:none;backdrop-filter:none;border:none;margin:0 1.65em;gap:.25em;padding:.75em .8em}
+#ride-phone .rf-drivers button{flex:0 0 calc((100% - .5em)/3)}
+#ride-phone .rf-drivers span{white-space:nowrap;letter-spacing:-.03em;text-shadow:0 1px 4px #10101e}
+#ride-phone [data-app=driver] i{background:#202127}
+#ride-phone [data-app=food] i{background:#ed1430}
+#ride-phone .rf-drivers .rf-live:after{background:#59e799;box-shadow:0 0 0 2px #202126}
+#ride-phone .rf-driver{--app:#101116}
+#ride-phone .rf-food{--app:#e1132e}
+#ride-phone .rf-driver header{display:flex;align-items:center;justify-content:center;gap:.34em;font-weight:500;position:relative;padding:.62em 0 .91em}
+#ride-phone .rf-driver header strong{font-size:1.47em;color:var(--app);letter-spacing:-.07em}
+#ride-phone .rf-food header strong{font-style:italic;font-weight:850}
+#ride-phone .rf-driver header button{position:absolute;left:.5em;padding:.55em}
+#ride-phone .rf-driver .rf-map{flex:1 0 9em;min-height:9em}
+#ride-phone .rf-dispatch{background:white;position:relative;border-radius:1.5em 1.5em 0 0;margin-top:-1em;padding:1.2em 1.15em .65em;box-shadow:0 -3px 16px #12192215}
+#ride-phone .rf-dispatch h2{margin:.35em 0}
+#ride-phone .rf-dispatch p{font-size:.95em;color:#555;line-height:1.5;margin:.5em 0 1em}
+#ride-phone .rf-offer-label{color:var(--app);font-size:.92em;font-weight:650}
+#ride-phone .rf-pay{display:flex;gap:.5em;align-items:center;justify-content:space-between;margin:.25em 0 .65em}
+#ride-phone .rf-pay b{font-size:2.1em;font-weight:670;letter-spacing:-.06em}
+#ride-phone .rf-pay span{font-size:.87em;color:#45454b}
+#ride-phone .rf-dispatch ol{padding:.8em 0 0;list-style:none;margin:0;border-top:1px solid #ddd}
+#ride-phone .rf-dispatch li{position:relative;padding:0 0 .97em 1.62em;line-height:1.33}
+#ride-phone .rf-dispatch li:before{content:"";position:absolute;left:.06em;top:.4em;height:.51em;width:.51em;border:2px solid var(--app);border-radius:50%}
+#ride-phone .rf-dispatch li:first-child:after{content:"";position:absolute;top:1.4em;bottom:-.18em;left:.41em;width:1px;background:#acafb9}
+#ride-phone .rf-dispatch li:last-child:before{border-radius:1px;background:var(--app)}
+#ride-phone .rf-dispatch .rf-done{opacity:.5}
+#ride-phone .rf-dispatch .rf-next small{color:var(--app);font-weight:700}
+#ride-phone .rf-dispatch li b{display:block;font-size:.96em}
+#ride-phone .rf-dispatch li small{font-size:.8em}
+#ride-phone .rf-driver .rf-bonus{font-size:.8em;margin:0 0 .96em;color:#18745b;font-weight:550}
+#ride-phone .rf-offer-actions{display:flex;align-items:center;gap:.48em;margin-top:.22em}
+#ride-phone .rf-dispatch button{font-size:.96em;text-align:center;padding:1em .45em;border-radius:.8em;font-weight:650;margin:0}
+#ride-phone .rf-dispatch .rf-confirm{flex:1;background:var(--app)}
+#ride-phone .rf-dispatch .rf-reject{background:#efeff1;width:31%}
+@media(max-height:680px){#ride-phone .rf-driver header{padding:.35em 0 .61em}#ride-phone .rf-dispatch{padding:.9em 1em .4em}#ride-phone .rf-dispatch li{padding-bottom:.7em}}
+@media(max-height:500px) and (min-width:550px){
+ #ride-phone .rf-driver{display:grid;grid-template-columns:1fr 1.08fr;grid-template-rows:auto 1fr}
+ #ride-phone .rf-driver header{grid-area:1/1}
+ #ride-phone .rf-driver .rf-map{height:100%;min-height:7em}
+ #ride-phone .rf-dispatch{grid-area:1/2/3/3;margin:0;border-radius:0;align-self:center;box-shadow:none}
+ #ride-phone .rf-lock span{font-size:.88em}
+ #ride-phone .rf-lock:has(+ .rf-party){display:flex;gap:.6em;align-items:center;justify-content:center;margin:.1em 1em auto}
+ #ride-phone .rf-lock:has(+ .rf-party) time{font-size:2em}
+ #ride-phone .rf-lock:has(+ .rf-party) span{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #ride-phone .rf-party{margin:.35em 0}
+ #ride-phone .rf-drivers{padding-block:.12em}
+ #ride-phone .rf-dock{margin-block:.3em 0;padding-block:.45em}
+}
+#ride-phone [data-app=sms] i{background:linear-gradient(#64ed70,#12b14c)}
+#ride-phone .rf-drivers [data-app=sms].rf-live:after{background:#ff3645;box-shadow:0 0 0 2px white}
+#ride-phone .wa-inbox,#ride-phone .wa-chat{background:#fff;color:#15251e;overflow:hidden}
+#ride-phone .wa-head{display:flex;align-items:center;gap:.7em;flex:none;padding:.55em 1em .7em;border-bottom:1px solid #e3e9e5;background:#fff}
+#ride-phone .wa-back{width:2.3em;height:2.3em;display:grid;place-items:center;color:#116640}
+#ride-phone .wa-brand{font-size:1.4em;color:#12824c;letter-spacing:-.05em}
+#ride-phone .wa-inbox h2{margin:.85em .85em .4em;font-size:1.65em;letter-spacing:-.045em}
+#ride-phone .wa-list,#ride-phone .wa-log{overflow:auto;overscroll-behavior:contain;min-height:0}
+#ride-phone .wa-contact{display:flex;align-items:center;gap:.65em;padding:.84em 1em;width:100%;border-bottom:1px solid #edf0ed}
+#ride-phone .wa-avatar{position:relative;overflow:hidden;display:grid;place-items:center;flex:none;width:2.65em;height:2.65em;border-radius:50%;color:#58736b;background:#dee9e3}
+#ride-phone .wa-avatar[data-contact=weather]{color:#fff;background:#26516f}
+#ride-phone .wa-avatar[data-contact=weather] svg{color:#ffcf6c}
+#ride-phone .wa-avatar[data-contact=creator]{background:#14142b url(f699e49c024520fe-favicon.svg) center/82% no-repeat}
+#ride-phone .wa-creator{display:grid;min-width:0;gap:.12em}
+#ride-phone .wa-creator a{font-size:.88em;line-height:1.5;color:#086441;text-underline-offset:.16em;overflow-wrap:anywhere}
+#ride-phone .wa-notice{position:absolute;z-index:5;top:2.7em;left:.6em;right:.6em;display:flex;align-items:center;gap:.6em;min-height:3.85em;padding:.46em .7em;color:#193f32;background:#f5fff9;border:1px solid #a8d2bc;border-radius:1.05em;box-shadow:0 .25em 1.3em #153f3440}
+#ride-phone .wa-notice>span{display:grid;gap:.16em;min-width:0}
+#ride-phone .wa-notice>span>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.86em}
+#ride-phone .wa-summary{display:grid;flex:1;min-width:0;gap:.25em}
+#ride-phone .wa-summary span{font-size:.86em;color:#54625c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ride-phone .wa-meta{display:grid;justify-items:end;gap:.42em;font-size:.72em;color:#51685d}
+#ride-phone .wa-meta b{border-radius:2em;min-width:1.55em;text-align:center;padding:.17em;background:#167945;color:white}
+#ride-phone .wa-chat{background:#efe9df}
+#ride-phone .wa-log{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:.55em;padding:1em .8em;background:radial-gradient(#b5ac982e 1px,transparent 1px) 0 0/13px 13px}
+#ride-phone .wa-bubble{max-width:89%;border-radius:.15em .8em .8em .8em;padding:.55em .75em .35em;background:white;box-shadow:0 1px 2px #192d2326}
+#ride-phone .wa-out{align-self:flex-end;background:#d8f9c9;border-radius:.8em .15em .8em .8em}
+#ride-phone .wa-bubble p{font-size:.96em;line-height:1.43;margin:0}
+#ride-phone .wa-bubble time{display:block;margin-top:.14em;text-align:right;font-size:.69em;color:#587061}
+#ride-phone .wa-pin{display:flex;align-items:center;gap:.65em;padding:.6em .7em;border-radius:.55em;background:#edf5ec;color:#165b43;margin-top:.55em;width:100%}
+#ride-phone .wa-pin span{display:grid;gap:.1em}#ride-phone .wa-pin small{font-size:.74em}
+#ride-phone .wa-reply{align-self:flex-end;border:1px solid #c5d6ca;background:white;color:#10603e;padding:.6em 1em;border-radius:2em;margin:.4em .8em;font-weight:600}
+#ride-phone .wa-compose{display:grid;flex:none;grid-template-columns:1fr auto;align-items:center;gap:.3em .5em;padding:.5em .75em;background:#f5f7f5;border-top:1px solid #deded9}
+#ride-phone .wa-compose textarea{font:inherit;font-size:16px;line-height:1.3;resize:none;background:white;border:1px solid #c7d4cd;color:inherit;border-radius:1em;padding:.5em .7em;min-width:0;width:100%;user-select:text;-webkit-user-select:text}
+#ride-phone .wa-compose button{min-height:44px;border-radius:2em;padding:0 .9em;color:white;background:#116640;text-align:center;font-weight:650}
+#ride-phone .wa-compose button:disabled{background:#d6e2d8;color:#465b4c;cursor:default}
+#ride-phone .wa-compose small{grid-column:1/-1;text-align:center;color:#475b50}
+#ride-phone .wa-report{grid-column:1/-1;display:flex;align-items:center;gap:.5em;min-width:0;
+  padding-left:.55em;background:#dcece5;border-left:3px solid #168667;border-radius:.42em;color:#11573f}
+#ride-phone .wa-report strong{flex:1;font-size:.9em;padding:.35em 0;overflow:hidden;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+#ride-phone .wa-report button{display:grid;place-items:center;min-height:36px;width:36px;padding:0;background:none;color:inherit}
+#ride-phone .wa-chat:has(.wa-compose) .wa-out p{white-space:pre-wrap;overflow-wrap:anywhere}
+#ride-phone .wa-followup{display:grid;gap:.45em;margin-top:.58em;border-top:1px solid #e3e9e5;padding-top:.6em}
+#ride-phone .wa-followup label{display:grid;gap:.42em;min-width:0;font-size:.92em;font-weight:650}
+#ride-phone .wa-followup input[type=email]{border:1px solid #b6c8bf;min-width:0;width:100%;padding:.55em .65em;border-radius:.65em;cursor:text;font-size:16px;font-weight:400;user-select:text;-webkit-user-select:text}
+#ride-phone .wa-followup .wa-news{display:flex;align-items:center;font-size:.85em;font-weight:500;min-height:40px;cursor:pointer}
+#ride-phone .wa-news input{appearance:auto;accent-color:#116640;flex:none;width:19px;height:19px}
+#ride-phone .wa-followup div{display:flex;gap:.4em}
+#ride-phone .wa-followup button{flex:auto;min-height:40px;border-radius:1.6em;padding:.35em .6em;text-align:center;color:#116640;font-weight:650;font-size:.9em}
+#ride-phone .wa-followup button[type=submit]{background:#116640;color:white}
+#ride-phone .wa-followup button:disabled{background:#e3ebe6;color:#53645c;cursor:default}
+#ride-phone .wa-followup small{color:#91282a}
+#ride-phone .wa-followup small:empty{display:none}
+#ride-phone .wa-bubble .wa-saved{color:#116640;margin-top:.35em;font-size:.88em}
+@media(max-height:500px) and (min-width:550px){
+  #ride-phone .wa-chat:has(.wa-compose) .wa-creator{grid-template-columns:auto auto;gap:.05em .7em}
+  #ride-phone .wa-chat .wa-creator b{grid-column:1/-1}
+  #ride-phone .wa-compose textarea{height:44px}
+  #ride-phone .wa-log:has(.wa-followup){padding-block:.35em}
+  #ride-phone .wa-followup{grid-template-columns:1.1fr 1fr;align-items:end;gap:.2em 1em;padding-top:.3em;margin-top:.2em}
+  #ride-phone .wa-followup div,#ride-phone .wa-followup small{grid-column:1/-1}
+}
+#ride-phone [data-app=camera] i{background:linear-gradient(145deg,#edeceb,#a2a5ac)}
+
+/* The photographic album lives alongside WhatsApp, above the dock. */
+#ride-phone .rf-drivers{margin-inline:.5em;padding-inline:0;align-items:flex-start}
+#ride-phone .rf-drivers button{flex:1 1 0;min-width:0}
+#ride-phone .rf-drivers span{font-size:.71em;white-space:normal;text-align:center;line-height:1.1}
+#ride-phone [data-app=album] i{background:linear-gradient(145deg,#ff8652,#e73251)}
+#ride-phone .rf-album{background:#fffaed;overflow:hidden;color:#122e40}
+#ride-phone .rf-album header{display:flex;align-items:center;gap:.55em;padding:.5em .85em .88em;background:white}
+#ride-phone .rf-album header button{display:grid;place-items:center;background:#f2f4f5;border-radius:50%;width:2.2em;height:2.2em}
+#ride-phone .rf-album header b{font-size:1.18em;letter-spacing:-.045em}
+#ride-phone .rf-album header span{margin-left:auto;font-size:.74em;font-weight:650;color:#126460}
+#ride-phone .rf-album nav{display:flex;background:white;padding:0 .55em;box-shadow:0 2px 5px #1c203116;z-index:1}
+#ride-phone .rf-album nav button{text-align:center;flex:1 1 auto;font-weight:650;font-size:.74em;padding:.7em .16em 1em;border-bottom:3px solid transparent;color:#566374;letter-spacing:-.02em}
+#ride-phone .rf-album nav [aria-pressed=true]{color:#006660;border-color:#04847c}
+#ride-phone .rf-album section{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:.3em .87em 1.3em;scrollbar-width:thin}
+#ride-phone .rf-album details{border-bottom:1px solid #e3ddcd}
+#ride-phone .rf-album summary{display:flex;align-items:center;gap:.68em;padding:.83em 0;cursor:pointer;list-style:none}
+#ride-phone .rf-album summary::-webkit-details-marker{display:none}
+#ride-phone .rf-album summary i{flex:none;width:3em;height:3em;display:grid;place-items:center;background:#a9ddd1;border-radius:.65em;color:#105857}
+#ride-phone .rf-album details:nth-child(3n+2) i{background:#ffc86a}
+#ride-phone .rf-album details:nth-child(3n) i{background:#ffb59b}
+#ride-phone .rf-album i svg[viewBox="0 0 64 64"]{width:86%;transform:rotate(-7deg)}
+#ride-phone .rf-album summary>svg{flex:none;margin-left:auto;color:#60727b}
+#ride-phone .rf-album [open] summary>svg{transform:rotate(90deg)}
+#ride-phone .rf-album summary span{display:grid;gap:.18em}
+#ride-phone .rf-album summary small{font-size:.63em;text-transform:uppercase;font-weight:750;letter-spacing:.065em;color:#126761}
+#ride-phone .rf-album summary b{font-size:.97em;letter-spacing:-.024em;line-height:1.12}
+#ride-phone .rf-album summary em{font-size:.76em;font-style:normal;color:#576373;line-height:1.29}
+#ride-phone .rf-album .ra-active small{color:#ac3a21}
+#ride-phone .rf-album p{font-size:.87em;line-height:1.48;margin:0 0 .9em;white-space:pre-line}
+#ride-phone .rf-album section button{padding:.76em 1.15em;border-radius:2em;background:#006960;color:white;font-size:.87em;font-weight:650;margin-bottom:1em}
+#ride-phone .ra-empty{text-align:center;padding:10% 7%}
+#ride-phone .ra-empty svg{display:block;margin:0 auto 1.3em;background:#7cd4c7;transform:rotate(-8deg);width:min(6em,16vh);box-shadow:4px 4px #f4b246}
+#ride-phone .ra-empty b{display:block;letter-spacing:-.04em;font-size:1.22em;margin-bottom:.42em}
+@media(max-height:500px){#ride-phone .ra-empty{padding:4%}#ride-phone .rf-album header{padding-block:.22em}}
+
+/* The viewfinder and gallery share the same upright handset in either orientation. */
+#ride-phone:is(.rf-camera,.rf-gallery){background:#101214;color:#f7f7f7;width:min(362px,93vw,49dvh);height:min(730px,92dvh)}
+#ride-phone:is(.rf-camera,.rf-gallery)>.rf-status{fill:currentColor}
+#ride-phone:is(.rf-camera,.rf-gallery)>.rf-close{display:none}
+#ride-phone:is(.rf-camera,.rf-gallery) .rf-main{height:calc(100% - 2.8em);overflow:hidden;position:relative}
+#ride-phone .pc-display{flex:1;min-height:0;display:grid;place-items:center;container-type:size;background:#090a0b}
+#ride-phone .pc-frame{display:block;width:min(100cqw,56.25cqh);height:auto;aspect-ratio:9/16;touch-action:none;cursor:grab}
+#ride-phone .pc-frame:active{cursor:grabbing}
+#ride-phone .pc-tools{flex:none;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;justify-items:center;padding:.7em 0 1em}
+#ride-phone .pc-tools button{display:grid;place-items:center;min-width:44px;min-height:44px;color:white;border-radius:50%}
+#ride-phone .pc-tools button:not(.pc-shutter):hover{background:#313336}
+#ride-phone .pc-tools .pc-shutter{width:3.8em;height:3.8em;font-size:1em;color:transparent;background:#fafafa;box-shadow:inset 0 0 0 3px #252628,0 0 0 2px white}
+#ride-phone .pc-flip:disabled{visibility:hidden}
+#ride-phone .pc-status{font-size:.88rem}
+#ride-phone .pc-finder>.pc-status:not(:empty){position:absolute;bottom:6em;align-self:center;background:#141519e8;padding:.5em .9em;border-radius:1em}
+#ride-phone .pc-review img{display:block;flex:1 1 0;min-height:0;width:100%;object-fit:contain}
+#ride-phone .pc-actions{padding:.45em 1em .8em;flex:none;background:#1c1e20;color:white;text-align:center}
+#ride-phone .pc-actions div{display:flex;justify-content:space-around}
+#ride-phone .pc-actions button{display:grid;place-items:center;width:3.3em;min-height:44px;border-radius:.8em;color:#f3f4f4}
+#ride-phone .pc-actions button:hover{background:#323639}
+#ride-phone .pc-actions .pc-status:not(:empty){display:block;margin:.15em 0 .45em}
+#ride-phone .pc-actions input{width:95%;background:white;color:#131416;padding:.35em}
+
+/* The in-game navigator keeps its own destination even during a paid ride. */
+#ride-phone.rf-maps .rf-atlas .rf-find{border:2px solid #182332;color:#182332}
+#ride-phone.rf-maps .rf-atlas .rf-info{background:#162333;color:white;border-radius:1.55em}
+#ride-phone.rf-maps .rf-atlas .rf-info small{color:#52dfff;font-size:.88em}
+#ride-phone.rf-maps .rf-atlas .rf-info .rf-route{background:#3dd8ff;color:#142535}
+#ride-phone.rf-maps .rf-atlas .rf-zoom button:last-child{background:#33d6ff;color:#142535}
+
+#ride-phone [data-app=radio] i{background:linear-gradient(145deg,#dc3164,#70278e)}
+#ride-phone .rf-dock button{min-width:0}
+#ride-phone .rf-radio{background:linear-gradient(155deg,#462454,#1e1932 44%);color:white;padding:0 6% 1em}
+#ride-phone .rf-radio header{display:flex;align-items:center;gap:.45em;font-size:1.55em;font-weight:800;padding-top:.45em}
+#ride-phone .rf-radio header button{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#ffffff1a}
+#ride-phone .rf-radio p{color:#ffdc91;min-height:2.4em;font-size:.92em;line-height:1.2}
+#ride-phone .rf-radio section button{display:flex;align-items:center;width:100%;padding:.83em;min-height:44px;gap:.8em;border-bottom:1px solid #ffffff24;font-weight:600}
+#ride-phone .rf-radio section button::before{content:"";border:.38em solid transparent;border-left:.65em solid currentColor}
+#ride-phone .rf-radio section button:first-child::before{border:none;background:currentColor;width:.73em;height:.73em;margin-right:.3em}
+#ride-phone .rf-radio [aria-pressed=true]{color:#ffe0a2;background:#ffffff14;border-radius:.75em}
+#ride-phone .rf-radio button:focus-visible{outline:2px solid #ffdc91;outline-offset:-2px}
+#ride-phone .rf-quiet{display:flex;align-items:center;gap:.45em;font-size:.92em;cursor:pointer;margin-bottom:.6em}
+#ride-phone .rf-quiet input{appearance:auto;width:1.15em;height:1.15em;accent-color:#172130}

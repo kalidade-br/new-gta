@@ -1,0 +1,147 @@
+/* One bottom anchor. The action list and thumb controls participate in
+   the same flow, independently of the render scale and browser chrome. */
+#game-hud .gh-touch{display:none}
+#game-hud.gh-mobile{
+  --edge:clamp(12px,3.6vmin,24px);--pad:clamp(52px,15.5vmin,70px);
+  --gap:clamp(7px,2vmin,10px);--deck:calc(3 * var(--pad) + 2 * var(--gap));
+  --stick:clamp(100px,30vmin,146px);
+  --stick-zone:calc(var(--floor) + var(--stick) * 1.23);
+  --left:max(var(--edge),env(safe-area-inset-left));
+  --right:max(var(--edge),env(safe-area-inset-right));
+  --floor:max(var(--edge),env(safe-area-inset-bottom));
+  --rim:#fff3d3aa;--glass:linear-gradient(160deg,#252943e8,#0c1026cf);
+  -webkit-touch-callout:none
+}
+#game-hud.gh-mobile kbd,#game-hud.gh-mobile .gh-look{display:none}
+#game-hud.gh-mobile .gh-controls{
+  position:absolute;right:var(--right);bottom:var(--floor);width:var(--deck);
+  display:flex;flex-direction:column;gap:var(--gap);align-items:flex-end
+}
+#game-hud.gh-mobile .gh-touch{display:contents}
+#game-hud.gh-mobile .gh-pad{
+  display:flex;justify-content:flex-end;gap:var(--gap);align-items:center
+}
+#game-hud.gh-mobile .gh-controls button:not([hidden]){
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  position:relative;min-width:0;min-height:44px;box-sizing:border-box;
+  background:var(--glass);color:#fff7e1;border:2px solid var(--rim);
+  box-shadow:0 2px 0 1px #090d20ba,inset 0 2px #ffffff18;
+  padding:2px;clip-path:none;border-radius:32px;text-align:center;
+  font-size:clamp(10px,2.65vmin,13px);line-height:1.12;
+  touch-action:none;-webkit-tap-highlight-color:transparent;text-shadow:1px 1px var(--ink)
+}
+#game-hud.gh-mobile .gh-controls svg{
+  flex:none;width:calc(var(--pad) * .46);height:calc(var(--pad) * .46);
+  fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round
+}
+#game-hud.gh-mobile .gh-controls button>*{pointer-events:none}
+#game-hud.gh-mobile .gh-controls .gh-pad button{
+  border-radius:50%;width:var(--pad);height:var(--pad);
+  font-size:clamp(9px,2.35vmin,11px);gap:2px
+}
+#game-hud.gh-mobile .gh-pad button span{max-width:100%;text-wrap:balance}
+#game-hud.gh-mobile .gh-pad button[data-hold=hand]{gap:0}
+#game-hud.gh-mobile .gh-pad button[data-hold=hand] svg{height:calc(var(--pad) * .34)}
+#game-hud.gh-mobile .gh-pad button[data-key=jump],
+#game-hud.gh-mobile .gh-low button[data-key=duck]{color:var(--foam);border-color:var(--foam)}
+#game-hud.gh-mobile .gh-pad button[data-hold=pulse]{color:var(--sun);border-color:var(--sun)}
+
+#game-hud.gh-mobile .gh-wheel button[data-key=F]{border-color:var(--foam);color:var(--foam)}
+#game-hud.gh-mobile .gh-wheel button[data-key=F]:disabled{opacity:.75}
+#game-hud.gh-mobile .gh-controls .gh-wheel button:is(:disabled,[data-caption=Cancelar]){font-size:clamp(8px,2.1vmin,10px)}
+/* The temporary list grows upward. Each label gets the entire line,
+   including the tuner, without relocating the permanent controls. */
+#game-hud.gh-mobile .gh-controls .gh-actions{
+  position:relative;inset:auto;display:flex;flex-direction:column;gap:0;
+  width:var(--deck);filter:none
+}
+#game-hud.gh-mobile .gh-controls .gh-actions:empty{display:none}
+#game-hud.gh-mobile .gh-controls .gh-actions button{
+  flex:none;flex-direction:row;width:100%;max-width:none;padding:3px 6px;
+  background:#12162cee;border-radius:11px;gap:6px;font-size:clamp(11px,2.9vmin,14px);
+  line-height:1.16;min-height:34px;margin-block:3px
+}
+#game-hud.gh-mobile .gh-controls .gh-actions button:after{
+  content:"";position:absolute;inset:-3px 0
+}
+#game-hud.gh-mobile .gh-controls .gh-actions svg{width:17px;height:17px}
+#game-hud.gh-mobile .gh-controls .gh-actions button:is([data-key=F],[data-key=horn]){
+  order:2;background:var(--sun);border-color:#ffecac;color:var(--ink);text-shadow:none
+}
+#game-hud.gh-mobile .gh-actions button small{
+  display:block;font:inherit;color:var(--foam);font-size:.92em
+}
+#game-hud.gh-mobile .gh-actions [data-key=T] small{color:#ffadab;font-size:.85em}
+#game-hud.gh-mobile .gh-actions button span{overflow-wrap:break-word}
+#game-hud.gh-mobile .gh-controls .gh-actions button[data-key=T]{order:1}
+#game-hud.gh-mobile .gh-actions [data-key=T] svg{color:var(--foam)}
+#game-hud.gh-mobile .gh-controls .gh-pad button.pressed,#game-hud.gh-mobile .gh-controls button:active{
+  background:var(--sun);color:var(--ink);border-color:#fff6c4;transform:translateY(2px);box-shadow:0 1px #121229;text-shadow:none
+}
+#game-hud.gh-mobile .gh-controls .gh-pad button.pressed svg{color:var(--ink)}
+@media(orientation:landscape) and (max-height:480px){
+  #game-hud.gh-mobile{--pad:clamp(52px,14.5vmin,62px);--gap:7px}
+  #game-hud.gh-mobile .gh-controls .gh-pad svg{width:17px;height:17px}
+  #game-hud.gh-mobile .gh-controls .gh-actions button{padding-block:1px;min-height:32px}
+}
+/* The idle ring hints where to place a thumb. Its whole corner catches
+   touches, including the empty margin outside the ring and knob. */
+#game-hud.gh-mobile .gh-stick-zone{
+  position:fixed;left:0;bottom:0;width:min(46vw,calc(100vw - var(--right) - var(--deck) - 7px),calc(var(--left) + var(--stick) * 1.54));
+  height:var(--stick-zone);touch-action:none;pointer-events:auto;
+  -webkit-tap-highlight-color:transparent
+}
+#game-hud.gh-mobile .gh-stick{
+  position:absolute;left:calc(var(--left) + var(--stick) * .55);top:calc(var(--stick) * .65);
+  transform:translate(-50%,-50%);display:grid;place-items:center;width:var(--stick);aspect-ratio:1;
+  border-radius:50%;border:2px solid #fff5d2a3;box-sizing:border-box;
+  background:radial-gradient(circle,#11102852 41%,#1212298f 42%,#171934a6 68%,#16143247 70%);
+  box-shadow:0 2px 0 2px #1212298a,inset 0 0 0 3px #1212297d;pointer-events:none
+}
+#game-hud.gh-mobile .gh-stick:before{
+  content:"";position:absolute;inset:5%;background:#fff3cdcb;
+  clip-path:polygon(43% 8%,50% 1%,57% 8%,92% 8%,92% 43%,99% 50%,92% 57%,92% 92%,57% 92%,50% 99%,43% 92%,8% 92%,8% 57%,1% 50%,8% 43%,8% 8%,43% 8%,43% 8%,8% 8%,8% 92%,92% 92%,92% 8%)
+}
+#game-hud.gh-mobile .gh-stick i{
+  width:43%;aspect-ratio:1;border-radius:50%;background:#f6edcfda;
+  box-shadow:0 3px 0 2px #151332b8,inset 0 0 0 4px #2929448c,inset 0 -6px #a69f8a
+}
+#game-hud.gh-mobile .active .gh-stick{border-color:var(--foam);background-color:#12122940}
+#game-hud.gh-mobile .active .gh-stick i{background:var(--foam)}
+#game-hud.gh-mobile .active .gh-stick.full i{background:var(--sun)}
+/* Treat a second thumb on the HUD as gameplay, including touches that
+   start outside a hold button. The handset keeps its own map gestures. */
+#game-hud.gh-mobile,#game-hud.gh-mobile button{touch-action:none}
+/* Steering and pedals stay anchored when the action list changes. */
+#game-hud.gh-mobile:has(.gh-touch[data-mode=car]){
+  --drive-width:min(calc(var(--pad)*2.44),calc((100vw - var(--left) - var(--right) - 16px)*.5));
+  --drive-height:calc(var(--pad)*1.12);
+  --stick-zone:calc(var(--floor) + var(--drive-height) + var(--gap) + var(--pad))
+}
+#game-hud.gh-mobile .gh-pad:is(.gh-steer,.gh-dash){
+  position:fixed;left:var(--left);bottom:var(--floor);justify-content:flex-start
+}
+#game-hud.gh-mobile .gh-pad.gh-dash{bottom:calc(var(--floor) + var(--drive-height) + var(--gap))}
+#game-hud.gh-mobile .gh-pad:is(.gh-drive,.gh-steer){width:var(--drive-width)}
+#game-hud.gh-mobile .gh-controls .gh-pad:is(.gh-drive,.gh-steer) button{
+  flex:1;height:var(--drive-height);border-radius:calc(var(--pad)*.34);
+  color:#fff5d8;border-color:#fff1cfbd;background:linear-gradient(165deg,#262b47dc,#101428dc)
+}
+#game-hud.gh-mobile .gh-controls .gh-steer button svg{width:53%;height:53%;stroke-width:3}
+#game-hud.gh-mobile .gh-steer button span{display:none}
+#game-hud.gh-mobile .gh-controls .gh-drive button[data-hold=up]{color:#87fce4;border-color:#70ead5;background:#0d3439df}
+#game-hud.gh-mobile .gh-controls .gh-drive button[data-hold=down]{color:#ffb5ad;border-color:#ff928f;background:#452233df}
+#game-hud.gh-mobile .gh-touch[data-mode=car] .gh-wheel [data-hold=hand]{border-color:#ffce80;color:#ffda90}
+#game-hud.gh-mobile .gh-controls .gh-touch[data-mode=car] .gh-pad button.pressed{
+  background:var(--sun);color:var(--ink);border-color:#fff6c4
+}
+@media (max-width:375px){
+  #game-hud.gh-mobile:has(.gh-touch[data-mode=car]){--pad:clamp(46px,14.4vmin,54px);--gap:5px}
+}
+@media (orientation:landscape) and (max-height:405px){
+  #game-hud.gh-mobile:has(.gh-touch[data-mode=car]){--pad:46px;--gap:5px}
+  #game-hud.gh-mobile:has(.gh-touch[data-mode=car]) .gh-street-line{bottom:calc(env(safe-area-inset-bottom) + 90px)}
+  #game-hud.gh-mobile .gh-controls:has([data-mode=car]) .gh-actions{
+    position:absolute;bottom:0;right:calc(100% + var(--gap));width:min(27vw,170px)
+  }
+}

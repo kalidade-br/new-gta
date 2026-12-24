@@ -1,0 +1,125 @@
+/* The loading postcard links to the project author. */
+#loading{
+  z-index:1001;background:#141633;color:#fff4d5;text-align:center;
+}
+#loading:has(.rl-credit){background:transparent}
+#loading:not(:has(.rl-credit))+#rl-intro{display:none}
+#loading a:focus-visible{outline:2px solid #46ecda;outline-offset:2px}
+#loading .rl-credit a{color:inherit;text-decoration:none;padding:8px 0 4px}
+#loading .rl-credit a:hover{text-decoration:underline}
+#rl-intro{
+  position:fixed;inset:0;z-index:1000;pointer-events:none;
+  color:#fff4d5;text-align:center;
+  background:linear-gradient(#071851,#123eb2 32%,#ff917e 61%,#252057 75%)
+}
+/* The portrait painting brings both characters below the skyline. */
+#rl-intro::before,#rl-intro::after{content:"";position:absolute;inset:0;z-index:-1}
+#rl-intro::before{
+  background:url("recife-marco-zero__1imvsfb.webp") center/100% 100% no-repeat
+}
+@media(max-aspect-ratio:8/5){
+  #rl-intro::before{top:calc(80dvh - 50vw);mask-image:linear-gradient(transparent,black 9%)}
+}
+@media(max-aspect-ratio:9/10){
+  #rl-intro::before{
+    top:0;mask-image:none;background-image:url("recife-marco-zero-vertical__b9dujr.webp");
+    background-size:100% max(100%,144vw);background-position:center 32%
+  }
+}
+@media(min-aspect-ratio:2/1){
+  #rl-intro::before{background-size:100% 51vw;background-position:center 23%}
+}
+#rl-intro::after{
+  background:linear-gradient(transparent 75%,#17123935 85%,#0b0c2abc)
+}
+/* Place the byline relative to the illustrated title, above the roofline.
+   Both elements share these anchors even though the link lives over the art. */
+#loading,#rl-intro{
+  --title-height:min(30dvh,26vw);
+  --title-top:max(env(safe-area-inset-top),calc(17dvh - var(--title-height) / 2))
+}
+@media(max-aspect-ratio:9/10){
+  #loading,#rl-intro{
+    --title-height:min(25dvh,45vw);
+    --title-top:max(env(safe-area-inset-top),calc(15.2dvh - var(--title-height) / 2))
+  }
+}
+#rl-art{
+  position:absolute;top:var(--title-top);left:50%;transform:translateX(-50%);
+  width:auto;height:var(--title-height);display:block
+}
+canvas#rl-art{image-rendering:pixelated}
+#loading .rl-credit{
+  padding:8px 5px;margin-top:-8px;text-decoration:none;
+  position:absolute;top:calc(var(--title-top) + var(--title-height) + 1dvh);left:50%;transform:translateX(-50%);
+  white-space:nowrap;color:#ffefc8;font:normal clamp(11px,1.8vmin,15px)/1.2 Frevo,monospace;
+  letter-spacing:.025em;text-shadow:0 2px #241433,1px 1px #241433,-1px -1px #241433,1px -1px #241433,-1px 1px #241433
+}
+#loading[hidden]+#rl-intro{opacity:0;display:none;transition:opacity .16s,display .16s allow-discrete}
+#loading[hidden]+#rl-intro .rl-track div{transform:scaleX(1);transition-duration:.08s}
+#rl-intro .rl-wait{
+  position:absolute;left:50%;top:85%;transform:translate(-50%,-50%);
+  width:clamp(186px,33vmin,360px);font:normal clamp(15px,2.5vmin,25px)/1.2 Frevo,monospace;
+  letter-spacing:.04em;text-transform:uppercase;text-shadow:2px 2px #13132e,0 2px #13132e
+}
+#rl-intro .rl-dots{position:absolute;clip-path:inset(0);animation:rl-dots 1.2s steps(4,end) infinite}
+#rl-intro .rl-track{
+  height:clamp(10px,1.5vmin,16px);margin-top:.53em;padding:2px;background:#10132b;
+  box-shadow:0 0 0 2px #eee5cb,0 0 0 4px #14152f,3px 4px 0 3px #14152f
+}
+#rl-intro .rl-track div{
+  height:100%;transform:scaleX(var(--loaded,.055));transform-origin:left;transition:transform .22s;
+  background:linear-gradient(90deg,#40edc2 0 54%,#ffda44 54% 78%,#ff526d 78%);
+}
+#rl-intro .rl-track::after{
+  content:"";display:block;position:relative;top:-100%;height:100%;
+  background:repeating-linear-gradient(90deg,transparent 0 calc(5% - 2px),#10132b calc(5% - 2px) 5%)
+}
+@keyframes rl-dots{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -33% 0 0)}}
+@media(max-width:580px),(max-height:560px){
+  #rl-intro .rl-wait{top:81%}
+}
+@media(max-height:600px) and (max-width:420px){#rl-intro .rl-wait{top:74%}}
+@media(max-height:440px){
+  #rl-intro .rl-wait{top:74%;font-size:13px}
+}
+@media(max-height:360px){#rl-intro .rl-wait{top:71%}}
+@media(prefers-reduced-motion:reduce){
+  #loading[hidden]+#rl-intro,#rl-intro .rl-track div{transition:none}
+  #rl-intro .rl-dots{animation:none}
+}
+#loading[data-choosing] .save-menu{position:absolute;top:79%;left:2%;width:96%;transform:translateY(-25%)}
+#loading .save-menu p{display:inline-block;background:#141333d9;padding:.38em .7em;font-size:.88em}
+#loading[data-choosing]+#rl-intro .rl-wait{visibility:hidden}
+#loading[data-choosing] .save-menu[data-start]{top:83%}
+#loading .save-menu[data-start] button{min-width:9em;font-size:1.14em;padding:.64em 1.3em;box-shadow:0 5px #ec7024,0 8px #120e30}
+#loading .save-menu[data-start] button:hover{background:#ffea80}
+/* Keep hit targets and keyboard outlines still. Both layers disappear
+   with the menu and never animate on the delete confirmation. */
+@media(prefers-reduced-motion:no-preference){
+  :is(#loading .save-menu:is([data-start],[data-resuming]) button:first-child,.vr-screen [data-play]){
+    position:relative
+  }
+  :is(#loading .save-menu:is([data-start],[data-resuming]) button:first-child,.vr-screen [data-play])::before,
+  :is(#loading .save-menu:is([data-start],[data-resuming]) button:first-child,.vr-screen [data-play])::after{
+    content:"";pointer-events:none;position:absolute;inset:-3px;border-radius:inherit;
+    box-shadow:0 0 15px 3px #ffb830ba,inset 0 0 15px #fffacd;animation:rl-pulse 1.95s ease-in-out infinite
+  }
+  :is(#loading .save-menu:is([data-start],[data-resuming]) button:first-child,.vr-screen [data-play])::after{
+    border:2px solid #fff4a5;box-shadow:0 0 6px #ffc323;animation:rl-ping 1.95s ease-out infinite
+  }
+}
+@keyframes rl-pulse{0%,65%,100%{opacity:.08}26%{opacity:1}}
+@keyframes rl-ping{
+  0%,19%{opacity:0;transform:scale(1)}
+  26%{opacity:1}75%,100%{opacity:0;transform:scale(1.09,1.44)}
+}
+@media(max-height:460px){#loading[data-choosing] .save-menu{top:67%;font-size:14px}}
+@media(max-height:520px){#loading[data-choosing] .save-menu[data-start]{top:75%}}
+@media(max-aspect-ratio:9/10){
+  #loading[data-choosing] .save-menu,#loading[data-choosing] .save-menu[data-start]{
+    top:auto;bottom:max(42px,calc(34px + env(safe-area-inset-bottom)));transform:none
+  }
+  #loading .save-menu p{margin-bottom:.42em}
+  #rl-intro .rl-wait{top:87%}
+}

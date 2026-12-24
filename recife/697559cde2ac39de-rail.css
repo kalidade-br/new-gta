@@ -1,0 +1,107 @@
+/* The rail card uses the same Frevo lettering, ink and keycaps as the HUD. */
+#rail-ui{
+  --ink:#14142e;--paper:#fff9e5;--yellow:#ffdc45;--line:#27965a;
+  position:fixed;inset:0;z-index:40;pointer-events:none;color:var(--paper);
+  font:normal clamp(13px,1.65vmin,17px)/1.22 Frevo,monospace;
+  -webkit-user-select:none;user-select:none
+}
+#rail-ui button{cursor:pointer;touch-action:manipulation;color:inherit;background:none;border:0;font:inherit}
+#rail-ui button:focus-visible{outline:2px solid var(--yellow);outline-offset:-3px}
+#rail-ui kbd{font:inherit;background:var(--yellow);color:var(--ink);padding:3px 5px;box-shadow:0 2px #b28026}
+#rail-ui strong,#rail-ui b,#rail-ui small,#rail-ui h2{display:block;font-weight:normal;margin:0}
+#rail-ui small{font-size:.74em;color:#80f8e9;letter-spacing:.055em}
+body.rail-riding #game-hud .gh-actions,body.rail-choosing #game-hud,body.rail-choosing #location-sign{visibility:hidden}
+body.rail-choosing #rail-ui{
+  display:grid;justify-items:end;align-items:center;pointer-events:auto;padding:3vh max(3vw,env(safe-area-inset-right));
+  background:linear-gradient(90deg,#1111291a,#11112940 40%,#10102699)
+}
+#rail-ui section{pointer-events:auto;background:var(--ink);border:2px solid #090a1f;box-shadow:4px 5px #090a1f80}
+#rail-ui .rail-picker{
+  display:flex;flex-direction:column;width:min(395px,94vw);max-height:min(620px,92dvh);
+  border-top:6px solid var(--line)
+}
+.rail-picker header,.rail-direction,.rail-picker footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.rail-picker header{padding:14px 15px 11px 19px}
+.rail-picker header strong{font-size:1.42em;line-height:1.12;padding-top:4px}
+#rail-ui .rail-picker header button,#rail-ui .rail-direction button{
+  width:43px;height:43px;flex-shrink:0;font:700 32px/1 Arial,sans-serif;
+  background:#373956;border-radius:50%
+}
+.rail-direction{padding:8px 12px;background:#252743;text-align:center}
+.rail-direction div{flex:1}
+.rail-direction b{padding-top:4px}
+#rail-ui .rail-direction button{font-size:40px;line-height:.72;padding-bottom:6px;color:var(--yellow)}
+#rail-ui .rail-picker h2{padding:16px 19px 11px;font-size:.91em;color:var(--yellow)}
+.rail-stops{overscroll-behavior:contain;overflow-y:auto;scrollbar-color:#777b9c #1d1e39;padding:0 11px}
+#rail-ui .rail-stops button{
+  display:flex;align-items:center;gap:12px;position:relative;text-align:left;width:100%;min-height:46px;
+  padding:9px 12px 9px 37px;border-bottom:1px solid #ffffff16;touch-action:pan-y
+}
+.rail-stops button:before,.rail-stops button:after{content:"";position:absolute;left:16px;top:0;width:4px;height:100%;background:var(--line)}
+.rail-stops button:after{top:50%;margin:-6px 0 0 -4px;width:8px;height:8px;border:2px solid var(--paper);border-radius:50%;background:#12122a}
+.rail-stops button:last-child:before{height:50%}
+#rail-ui .rail-stops button small{margin-left:auto}
+#rail-ui .rail-stops button:disabled{--line:#717689;color:#b7b7c4;cursor:default;opacity:.78}
+#rail-ui .rail-stops button:disabled small{color:inherit;white-space:nowrap}
+#rail-ui .rail-stops .current{color:var(--ink);background:var(--yellow);outline:none}
+#rail-ui .rail-stops .current small{color:inherit}
+@media(hover:hover){#rail-ui button:hover:not(.current):not(:disabled){background:#414467}}
+.rail-picker footer{justify-content:center;gap:9px;padding:15px 10px;font-size:.81em;background:#252743}
+#rail-ui .rail-ticket{
+  position:absolute;bottom:max(22px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
+  display:grid;width:min(460px,60vw);grid-template-columns:1fr 1fr;gap:8px 12px;
+  padding:12px 15px;border-left:7px solid var(--line)
+}
+.rail-ticket div{grid-column:1/-1}
+.rail-ticket strong{font-size:1.24em;padding:4px 0}
+.rail-ticket div span{font-size:.84em;color:#d1d6ed}
+#rail-ui .rail-ticket button{font-size:.85em;background:#323451;min-height:42px;padding:5px 7px}
+#rail-ui .rail-ticket button:last-child{background:var(--yellow);color:var(--ink)}
+#rail-ui .rail-ticket button:last-child kbd{background:var(--ink);color:var(--yellow)}
+#rail-ui .rail-ticket button:disabled{opacity:.55;cursor:default}
+#rail-ui.rail-mobile kbd,#rail-ui.rail-mobile footer{display:none}
+@media(max-width:640px){
+  body.rail-choosing #rail-ui{justify-items:center;background:#10102685}
+  #rail-ui .rail-picker{max-height:min(570px,85dvh)}
+  #rail-ui .rail-ticket{left:auto;right:9px;transform:none;width:calc(100vw - 129px);min-width:180px;padding:9px;gap:7px}
+  #rail-ui .rail-ticket button{font-size:.9em}
+}
+@media(max-height:460px){
+  #rail-ui .rail-picker{max-height:93dvh}
+  .rail-picker header,.rail-picker footer,#rail-ui .rail-picker h2,.rail-direction{padding:5px 11px}
+  .rail-picker header strong{font-size:1.14em}
+  .rail-picker header small,.rail-picker footer{display:none}
+  #rail-ui .rail-ticket{bottom:9px;right:max(10px,env(safe-area-inset-right));left:auto;transform:none;width:min(45vw,380px);padding:8px}
+}
+#rail-ui .rail-search{
+  width:calc(100% - 30px);margin:0 15px 11px;padding:11px 14px;font:600 16px/1.25 system-ui,sans-serif;
+  color:#102036;background:#fff;border:2px solid transparent;border-radius:5px;user-select:text;-webkit-user-select:text
+}
+#rail-ui .rail-search:focus{outline:none;border-color:var(--yellow)}
+#rail-ui .rail-search::placeholder{color:#536176;font-weight:400}
+#rail-ui .rail-chip{
+  display:inline-grid;place-items:center;min-width:1.75em;height:1.75em;padding:0 .22em;
+  font:800 16px/1 system-ui,sans-serif;letter-spacing:-.04em;border-radius:2px;vertical-align:middle;
+  box-shadow:0 0 0 1px #ffffff42
+}
+#rail-ui header strong .rail-chip{margin-right:9px}
+#rail-ui .rail-stops .rail-result{padding:11px 9px;display:flex;justify-content:space-between;min-height:58px}
+#rail-ui .rail-result:before,#rail-ui .rail-result:after{display:none}
+#rail-ui .rail-result small{font:500 14px/1.2 system-ui,sans-serif;letter-spacing:0;margin-top:4px}
+.rail-path{display:flex;gap:4px;flex-shrink:0}
+#rail-ui .rail-picker:has(.rail-search:focus){max-height:min(620px,83dvh)}
+@media(max-height:460px){
+  #rail-ui .rail-search{margin-bottom:5px;padding:6px 10px}
+  #rail-ui .rail-picker:has(.rail-search:focus){max-height:94dvh}
+}
+#ride-caption{
+  position:fixed;left:50%;bottom:calc(8vh + env(safe-area-inset-bottom));transform:translateX(-50%);
+  z-index:11;color:#fff9e5;background:#14142eea;padding:.56em .86em;border-bottom:3px solid #00c4a6;
+  text-align:center;font:normal clamp(14px,2vmin,21px)/1.38 Frevo,monospace;pointer-events:none;
+  max-width:min(52vw,620px);width:max-content
+}
+#ride-caption b{font-weight:normal;color:#ffdc45;margin-right:.7em}
+body.rail-choosing #ride-caption,body:has(#game-hud[hidden]) #ride-caption{display:none}
+@media(max-width:740px),(pointer:coarse){
+  #ride-caption{bottom:40%;max-width:80vw}
+}

@@ -1,0 +1,184 @@
+.party-card{
+  --ink:#14132e;--mint:#4ff0cf;--yellow:#ffdb45;--paper:#fff6d7;
+  width:min(392px,calc(100vw - 36px));color:var(--paper);background:#181733f7;
+  border:3px solid var(--ink);font:normal 15px/1.3 Frevo,monospace;
+  padding:17px 19px 14px;box-shadow:0 0 0 2px var(--paper),6px 7px 0 2px #101124a1;
+  text-align:left;letter-spacing:.01em;color-scheme:dark;
+}
+.party-card:before{display:block;content:"";height:4px;margin:-17px -19px 13px;
+  background:linear-gradient(90deg,#ff516a 25%,#ffda46 25% 50%,#40edbf 50% 75%,#438cff 75%)}
+.party-lobby{position:absolute;left:50%;bottom:max(10%,60px);transform:translateX(-50%)}
+.party-card h1,.party-card h2{margin:0;font:normal 20px/1.24 Frevo,monospace;text-shadow:2px 2px #101128;overflow-wrap:anywhere}
+.party-card h1{margin-bottom:11px;text-align:center}
+.party-lobby header{position:relative}
+.party-lobby .party-back{position:absolute;left:-10px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:42px;background:none;color:var(--mint)}
+.party-back:not([hidden])+h1{padding-inline:32px}
+.party-card h1 i,.party-card li i{display:inline-block;width:10px;height:10px;background:var(--player,var(--mint));box-shadow:2px 2px #111227}
+.party-card h1 i{margin:0 11px 2px 0}
+.party-card input,.party-card button{font:inherit;border:0;min-height:42px;min-width:0;border-radius:0}
+.party-card button{cursor:pointer;touch-action:manipulation}
+.party-card :disabled{cursor:progress;opacity:.7}
+.party-card :focus-visible{outline:2px solid #fff;outline-offset:3px}
+.party-card input{color:#fff;background:#0b0c23;border:2px solid #4b4972;padding:7px 9px;flex:1;width:100%;font-size:16px;caret-color:var(--mint)}
+.party-card input::placeholder{color:#aaaacb}
+.party-card button:hover{filter:brightness(1.12)}
+.party-card .party-yellow{padding:.6em .85em;color:#11132e;background:var(--yellow);box-shadow:0 3px #d78226}
+.party-card .party-link{display:block;margin:12px auto -6px;font-size:14px;background:none;color:var(--mint);min-height:34px}
+.party-card .party-link:hover{text-decoration:underline;text-underline-offset:3px}
+.party-join,.party-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.party-join[hidden],.party-wait button[hidden]{display:none}
+.party-wait{display:grid;gap:6px;margin-top:15px}
+.party-wait .party-link{display:grid;place-items:center;margin:0;min-height:44px;font-size:16px}
+.party-card p{margin:12px 0 0;color:var(--yellow);text-align:center;font-size:14px}
+.party-card p:empty{display:none}
+.party-panel{max-height:calc(100dvh - 40px);margin:auto;overscroll-behavior:contain}
+.party-panel::backdrop{background:#0e0f25a8}
+.party-panel header{display:flex;align-items:center;justify-content:space-between}
+.party-panel h2 span{font-size:15px;margin-left:5px;color:var(--mint)}
+.party-panel h2 b{font-weight:normal}
+.party-panel .party-close{margin:-7px -8px;font-size:30px;background:none;color:#fff6d7;flex:0 0 42px}
+.party-panel ul{list-style:none;padding:0;margin:10px 0 16px}
+.party-panel li{display:grid;grid-template-columns:11px minmax(0,1fr) auto auto;column-gap:8px;align-items:center;border-top:1px solid #36355c;padding:8px 0;min-height:48px}
+.party-panel li i{grid-row:1/3}
+.party-panel li b,.party-panel li small{grid-column:2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.party-panel li small{color:#bdc0d8;font:normal 12px/1.38 system-ui,sans-serif;letter-spacing:0}
+.party-panel li b{font-weight:normal;color:var(--player)}
+.party-panel li button{grid-area:1/3/3/4;min-height:36px;background:#28284f;color:#fff3c6;padding:5px 9px}
+.party-panel .party-course{color:var(--mint);margin-top:10px;font-size:14px;line-height:1.35}
+.party-panel.party-race li button:first-of-type{background:var(--mint);color:#101329}
+.party-panel input{margin-top:15px}
+.party-panel .party-link{color:#ff8d96}
+#game-hud .party-dock{
+  position:absolute;bottom:max(24px,env(safe-area-inset-bottom));left:50%;translate:-50% 0;
+  display:flex;gap:9px
+}
+#game-hud .party-dock button{
+  display:flex;gap:9px;align-items:center;padding:10px 14px;font-size:14px;line-height:1;color:#fff6d7;
+  border:2px solid #fff6d7;background:#14132ef0;box-shadow:0 0 0 2px #15132e,3px 4px #15132e96
+}
+#game-hud .party-dock .party-mic{padding:8px;justify-content:center;color:#ffd95a;min-width:42px;min-height:42px}
+#game-hud .party-dock .party-mic[aria-pressed=true]{color:var(--ink);background:#4ff0cf}
+#game-hud .party-mic.voice-pending{opacity:.65}
+/* The arrow belongs to the existing phone button so it follows every HUD layout. */
+#location-sign:not([hidden]):has(.party-call-hint) ~ #game-hud .gh-top [data-key=U]{
+  --bezel:0 0 0 3px var(--sun),0 0 0 6px var(--ink);
+}
+#location-sign:not([hidden]):has(.party-call-hint) ~ #game-hud .gh-top [data-key=U]::after{
+  content:"";pointer-events:none;position:absolute;right:calc(100% + 13px);top:11%;width:26px;height:22px;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 22'%3E%3Cpath d='M1 7h12V1l12 10-12 10v-6H1Z' fill='%23ffda40' stroke='%2314122c' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+#location-sign:not([hidden]):has(.party-call-hint) ~ #game-hud.gh-mobile .gh-top [data-key=U]::after{
+  right:calc(100% + 2px);top:calc(100% + 1px);width:22px;height:19px;rotate:-45deg
+}
+@media(max-width:1020px){
+  #location-sign:not([hidden]):has(.party-call-hint) ~ #game-hud:not(.gh-mobile) .gh-top [data-key=U]::after{
+    right:calc(50% - 13px);top:calc(100% + 21px);rotate:-90deg
+  }
+}
+.voice-tools{display:flex;align-items:stretch}
+#game-hud .party-dock .party-mix{min-width:40px;padding:8px;justify-content:center;color:#fff6d7;border-left-color:#77768c;box-shadow:2px 0 0 0 var(--ink),3px 4px #15132e96}
+#game-hud .party-mix[aria-expanded=true]{background:#fff6d7;color:var(--ink)}
+#party-balance{
+  position:absolute;right:0;bottom:calc(100% + 12px);width:min(252px,calc(100vw - 44px));
+  background:#14132ef7;border:2px solid #fff6d7;box-shadow:0 0 0 2px #15132e,3px 4px #15132e96;
+  padding:12px 13px 1px;pointer-events:auto;color:#ffdb45;box-sizing:border-box
+}
+#party-balance label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px}
+#party-balance label span:last-child{color:#4ff0cf}
+#party-balance output{color:#fff6d7;font-size:11px}
+#party-level{appearance:none;display:block;width:100%;height:38px;background:transparent;margin:0;touch-action:none;cursor:pointer}
+#party-level:focus-visible{outline:1px dashed #ffffff99;outline-offset:-2px}
+#party-level::-webkit-slider-runnable-track{height:6px;background:linear-gradient(90deg,#ffdb45,#fff6d7 49%,#14132e 49% 51%,#fff6d7 51%,#4ff0cf)}
+#party-level::-webkit-slider-thumb{appearance:none;width:15px;height:22px;margin-top:-8px;background:#fff6d7;box-shadow:0 0 0 2px #14132e,0 3px #14132e;border-bottom:3px solid #ceba95}
+#party-level::-moz-range-track{height:6px;background:linear-gradient(90deg,#ffdb45,#fff6d7 49%,#14132e 49% 51%,#fff6d7 51%,#4ff0cf)}
+#party-level::-moz-range-thumb{width:15px;height:20px;border-radius:0;background:#fff6d7;border:2px solid #14132e}
+#game-hud.gh-mobile #party-balance{bottom:auto;top:calc(100% + 10px);left:0;right:auto}
+#game-hud.gh-mobile .party-dock{left:var(--left);translate:none;top:max(14px,env(safe-area-inset-top));bottom:auto}
+#game-hud.gh-mobile button.party-open{padding:9px;font-size:12px;gap:6px}
+#game-hud.gh-mobile button.party-open svg{width:21px}
+@media(max-width:610px){
+  .party-card{font-size:14px}
+  #game-hud:not(.gh-mobile) .party-dock{bottom:15px;left:auto;right:16px;translate:none}
+}
+@media(orientation:portrait) and (max-width:620px){
+  #game-hud.gh-mobile .party-dock{top:calc(env(safe-area-inset-top) + 84px)}
+}
+/* Leave room for the wider "Convidar" state while waiting for a friend. */
+@media(orientation:landscape){
+  #game-hud.gh-mobile button.party-open{font-size:11px;padding-inline:6px;gap:4px}
+  body:has(#game-hud.gh-mobile .party-dock) #location-sign{
+    left:calc(50% + 10px);transform:translateX(-50%);box-sizing:border-box;
+    max-width:min(38vw,calc(100vw - 400px - 2 * max(env(safe-area-inset-left),env(safe-area-inset-right))))
+  }
+}
+@media(orientation:landscape) and (max-height:280px){
+  #game-hud.gh-mobile .party-dock{top:auto;bottom:var(--floor);left:49%;translate:-50% 0}
+  #game-hud.gh-mobile #party-balance{top:auto;bottom:calc(100% + 10px)}
+}
+@media(max-height:490px){
+  .party-lobby{bottom:max(35px,env(safe-area-inset-bottom));max-height:calc(100dvh - 56px);overflow:auto}
+  .party-lobby h1{font-size:16px;margin-bottom:7px}
+  .party-card .party-link{margin-top:5px}
+}
+.party-panel li .party-volume{grid-column:4;color:var(--mint);display:grid;place-items:center;width:37px}
+.party-panel li .party-volume[aria-pressed=true]{color:#ff8d96}
+.party-panel li .voice-heard{color:#101329;background:var(--mint)}
+@media(max-width:370px){
+  .party-panel{padding-inline:12px}
+  .party-panel:before{margin-inline:-12px}
+  .party-panel li{column-gap:5px}
+  .party-panel li button{font-size:12px}
+}
+#ride-phone .voice-contact>svg{color:#078e61;margin-right:.3em}
+#ride-phone .voice-contact:disabled{opacity:.6}
+#ride-phone .voice-contact strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.voice-face{image-rendering:pixelated;display:block;border-radius:50%;width:42px;height:42px}
+#ride-phone .voice-contact .voice-face{flex-shrink:0;width:2.65em;height:2.65em}
+.voice-call{
+  position:fixed;bottom:calc(max(24px,env(safe-area-inset-bottom)) + 62px);left:50%;transform:translateX(-50%);
+  width:min(332px,calc(100vw - 24px));z-index:50;display:flex;align-items:center;gap:9px;
+  padding:10px 12px;background:#101e25f7;color:white;border-radius:24px;
+  border:1px solid #ffffff38;box-shadow:0 5px 18px #08142757;pointer-events:auto;
+  font:500 14px/1.3 -apple-system,system-ui,sans-serif;text-align:left;letter-spacing:-.01em
+}
+.voice-call[hidden],.voice-call button[hidden],#ride-phone .voice-call button[hidden]{display:none}
+/* Keep calls and incoming messages outside the app viewport. Waze anchors
+   its search field to the top of that viewport, even after a rotation. */
+#ride-phone[open]:has(>.voice-call:not([hidden])){display:flex;flex-direction:column}
+#ride-phone:has(>.voice-call:not([hidden]))>.rf-status{flex:none}
+#ride-phone .voice-call{position:static;transform:none;align-self:center;flex:none;width:calc(100% - 12px);height:52px;padding:4px 6px;gap:6px}
+#ride-phone .voice-call:not([hidden])~.rf-main{flex:1;min-height:0;height:auto;position:relative}
+#ride-phone .voice-call:not([hidden])~.wa-notice{position:static;flex:none;margin:0 .6em}
+#ride-phone .voice-call:not([hidden])~.rf-close{position:static;flex:none;order:1}
+.party-panel .voice-call{position:relative;width:100%;margin-top:12px;bottom:auto;padding:7px;gap:5px}
+.voice-caption{flex:1;min-width:0}
+.voice-caption>*{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.voice-caption span{font-size:12px;color:#75ecb2;margin-top:2px;font-variant-numeric:tabular-nums}
+.voice-call button,#ride-phone .voice-call button{
+  display:grid;place-items:center;flex:none;width:42px;height:42px;min-height:42px;
+  border-radius:50%;border:0;color:white;background:#41535b;cursor:pointer;
+  padding:0;touch-action:manipulation
+}
+.voice-call .voice-pick,#ride-phone .voice-call .voice-pick{background:#069058}
+.voice-call .voice-end,#ride-phone .voice-call .voice-end{background:#e6364d}
+.voice-end svg{transform:rotate(135deg)}
+.voice-call[data-state=incoming] .voice-pick{box-shadow:0 0 0 4px #0cea8638}
+body:has(#party-balance:not([hidden]))>.voice-call{bottom:calc(max(24px,env(safe-area-inset-bottom)) + 144px)}
+body:has(#game-hud.gh-mobile)>.voice-call{
+  bottom:auto;left:max(14px,env(safe-area-inset-left));transform:none;
+  top:calc(max(14px,env(safe-area-inset-top)) + 56px);width:min(278px,calc(100vw - 28px));
+  padding:6px;gap:6px
+}
+body:has(#game-hud.gh-mobile #party-balance:not([hidden]))>.voice-call{margin-top:80px}
+@media(max-width:610px){
+  body:has(#game-hud.gh-mobile)>.voice-call{top:calc(env(safe-area-inset-top) + 140px)}
+}
+@media(max-width:610px) and (orientation:portrait){
+  body:has(>.voice-call:not([hidden])) #game-hud.gh-mobile .gh-sms{margin-top:62px}
+  body:has(>.voice-call:not([hidden])) #game-hud.gh-mobile:has(#party-balance:not([hidden])) .gh-sms{margin-top:142px}
+}
+#ride-phone .voice-channel .wa-avatar,.voice-picture:not(:has(canvas)){
+ display:grid;place-items:center;border-radius:50%;color:#fff;background:#008364;font:bold 1.2em system-ui,sans-serif
+}
+#ride-phone .voice-channel>svg{color:#078e61;margin-right:.3em}
+#ride-phone .voice-channel .wa-summary span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
